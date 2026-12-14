@@ -1,10 +1,10 @@
 {
- "last_fetch_at": "2026-12-13T21:25:43.734Z",
+ "last_fetch_at": "2026-12-14T13:57:40.283Z",
  "failed_sources": [
   "The Indian Express",
   "LiveLaw"
  ],
- "fetched": 630,
- "added": 210,
- "merged": 13
+ "fetched": 647,
+ "added": 313,
+ "merged": 19
 }
