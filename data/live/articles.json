@@ -1,5 +1,551 @@
 [
  {
+  "id": "405c0321ccd3",
+  "title": "After Lok Sabha elections year, Congress income down by 40%, expenditure by 51%",
+  "summary": "After Lok Sabha elections year, Congress income down by 40%, expenditure by 51%",
+  "content": [
+   "After Lok Sabha elections year, Congress income down by 40%, expenditure by 51%"
+  ],
+  "whyMatters": "Institutions, constitutional bodies and legislative developments may be tested through names, articles and appointment rules.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which constitutional article or body is involved?",
+   "Who appoints / removes the authority concerned?",
+   "Which house or committee is involved?"
+  ],
+  "category": "polity",
+  "tags": [
+   "Parliament"
+  ],
+  "published_at": "2026-12-19T23:36:30.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/after-lok-sabha-elections-year-congress-income-down-by-40-expenditure-by-51-11013182/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 6,
+   "aiat": 7,
+   "ssc": 6
+  },
+  "legal_relevance": 2,
+  "national_importance": 8,
+  "mcq_value": 7,
+  "staticLinks": [
+   "parliament"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 67
+ },
+ {
+  "id": "3c93e24214f6",
+  "title": "The juggernaut of repression: How India's rights are being erased",
+  "summary": "The juggernaut of repression: How India's rights are being erased Counterview",
+  "content": [
+   "The juggernaut of repression: How India's rights are being erased Counterview"
+  ],
+  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
+  "keyFacts": [
+   "The juggernaut of repression: How India's rights are being erased Counterview"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "reports",
+  "tags": [
+   "reports"
+  ],
+  "published_at": "2026-12-19T23:20:00.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Counterview",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVk1HZmdMc0N3YmVZdllMYUJXTy0xMEc2Z2JuWjNfYVdBMHZINXZEbzBYWXhKNk9ac3hBel9jVDA4dUZfem1ndGdFY2Q0UXFGXzlRNDR6akdxYXNWemQtZ0wwcGRIMUhpcXBxZXotUEpQdEUtVU1pNThmTXVDLVgxNmFpY1NwcjA?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 6,
+   "aiat": 5,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 9,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 58.5
+ },
+ {
+  "id": "87b3a01ca8bc",
+  "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+  "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+  "content": [
+   "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
+  ],
+  "whyMatters": "Defence items are tested through exercise/system names, participating countries and locations.",
+  "keyFacts": [
+   "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "defence",
+  "tags": [
+   "defence"
+  ],
+  "published_at": "2026-12-19T23:10:19.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 60
+ },
+ {
+  "id": "bb48463970ee",
+  "title": "Assembly to Upper Assam, Nellie violence clouds rehabilitation of 200 families",
+  "summary": "Assembly to Upper Assam, Nellie violence clouds rehabilitation of 200 families",
+  "content": [
+   "Assembly to Upper Assam, Nellie violence clouds rehabilitation of 200 families"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T22:58:51.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/assam-assembly-nellie-violence-clouds-families-rehabilitation-himanta-biswa-sarma-eviction-drive-11013168/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 57
+ },
+ {
+  "id": "8cdd025f083b",
+  "title": "BJP, Opposition set Winter Session stage; all-party meet today",
+  "summary": "BJP, Opposition set Winter Session stage; all-party meet today",
+  "content": [
+   "BJP, Opposition set Winter Session stage; all-party meet today"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T22:50:54.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/bjp-nitin-nabin-narendra-modi-amit-shah-congress-opposition-parliament-winter-session-stage-all-party-meet-today-sir-11013178/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 57
+ },
+ {
+  "id": "de474ed404f4",
+  "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+  "summary": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+  "content": [
+   "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Benjamin Netanyahu has accused Mr."
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "international"
+  ],
+  "published_at": "2026-12-19T22:33:45.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 8,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 63
+ },
+ {
+  "id": "15903c436de9",
+  "title": "Jalsa ownership row: Ramola Bachchan takes complaint against Jaya to Rajya Sabha",
+  "summary": "Jalsa ownership row: Ramola Bachchan takes complaint against Jaya to Rajya Sabha",
+  "content": [
+   "Jalsa ownership row: Ramola Bachchan takes complaint against Jaya to Rajya Sabha"
+  ],
+  "whyMatters": "Institutions, constitutional bodies and legislative developments may be tested through names, articles and appointment rules.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which constitutional article or body is involved?",
+   "Who appoints / removes the authority concerned?",
+   "Which house or committee is involved?"
+  ],
+  "category": "polity",
+  "tags": [
+   "Parliament"
+  ],
+  "published_at": "2026-12-19T22:32:01.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/amitabh-jalsa-ownership-row-ramola-bachchan-complaint-against-jaya-rajya-sabha-11013175/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 6,
+   "aiat": 7,
+   "ssc": 6
+  },
+  "legal_relevance": 2,
+  "national_importance": 8,
+  "mcq_value": 6,
+  "staticLinks": [
+   "parliament"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 66
+ },
+ {
+  "id": "a91ea00a4297",
+  "title": "Shaka Hislop",
+  "summary": "Shaka Hislop Welcome to the United Nations",
+  "content": [
+   "Shaka Hislop Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Shaka Hislop Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T22:26:21.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfY0JhbkhVVmNaV3RKbE8wb0RKeXplRW82VUp0WXlSZ2JGTmVWejdVWkNmUnBPNGhJWTJqWTJvdW1uVE5EeUszNA?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
+  "id": "13913b804375",
+  "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+  "summary": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
+  "content": [
+   "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command."
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command."
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "international"
+  ],
+  "published_at": "2026-12-19T22:10:09.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 60
+ },
+ {
+  "id": "b5dbc8faf3d5",
+  "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+  "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+  "content": [
+   "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [
+   "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T22:01:45.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 8,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 59
+ },
+ {
+  "id": "2e5e046a63c8",
+  "title": "The economy of peace",
+  "summary": "The economy of peace Welcome to the United Nations",
+  "content": [
+   "The economy of peace Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "The economy of peace Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T21:41:16.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51Nl9TOUJVNklNY1hVZmZuNVVSV3FNQ2tUbE9NcEM5MHpDYUx1SVNDc0J1WEFTclJwZE9YUDVHVTR3M1FxbDREaQ?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
+  "id": "29a0d6a0d9a2",
+  "title": "Indian Futures Market Costs Reach $558.60 Per $1 Million",
+  "summary": "Indian Futures Market Costs Reach $558.60 Per $1 Million Multibagg AI",
+  "content": [
+   "Indian Futures Market Costs Reach $558.60 Per $1 Million Multibagg AI"
+  ],
+  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
+  "keyFacts": [
+   "Indian Futures Market Costs Reach $558.60 Per $1 Million Multibagg AI"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "reports",
+  "tags": [
+   "reports"
+  ],
+  "published_at": "2026-12-19T21:19:28.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01elAxYjFwYWJTcGxWOEZuYnRKdjI1Z0FwOGhmdGFIa2c1ZG52M2o2Qjktby1oaXFFc0YzQkgwODUyanNjU2d2WW5jNVNoRi0ybF9CLUNTMElWZDJJZ3p4YkpmOFd1LUtBS29xbzdKZjJDT1ZlLWFIaGZzcnlFRzQ?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 6,
+   "aiat": 5,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 10,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 59.5
+ },
+ {
   "id": "0e4aca8b9e5e",
   "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
   "summary": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
@@ -516,6 +1062,285 @@
   "priority_score": 64.5
  },
  {
+  "id": "bb5e8362825b",
+  "title": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+  "summary": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country",
+  "content": [
+   "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "international"
+  ],
+  "published_at": "2026-12-19T21:10:43.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 60
+ },
+ {
+  "id": "81255baeb937",
+  "title": "Martin Nyrop appointed Deloitte Nordic CEO",
+  "summary": "Martin Nyrop appointed Deloitte Nordic CEO https://hrtoday.in/",
+  "content": [
+   "Martin Nyrop appointed Deloitte Nordic CEO https://hrtoday.in/"
+  ],
+  "whyMatters": "Appointments are tested as person → post → predecessor and the appointing authority.",
+  "keyFacts": [
+   "Martin Nyrop appointed Deloitte Nordic CEO https://hrtoday.in/"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "appointments",
+  "tags": [
+   "appointments"
+  ],
+  "published_at": "2026-12-19T20:58:55.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "https://hrtoday.in/",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcHFQdVFyMkZUeTVoYTFkTE9sTUFKRURDWGo2T1RkOUpDaWNZQVF3Y3F3OFBuVWV2Mk8wX3JzV2pnYXRheTZ4TVRIVElNZUJvVmRaSHhsRGJ5Qy1xcFNtNUJKMEp2RndZTjlJY1Bvaw?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 8
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 9,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 61.5
+ },
+ {
+  "id": "65812b4b1d68",
+  "title": "Cafeteria Special Offerings: Flavors Week and Thanksgiving Meal Riverview Café",
+  "summary": "Cafeteria Special Offerings: Flavors Week and Thanksgiving Meal Riverview Café Welcome to the United Nations",
+  "content": [
+   "Cafeteria Special Offerings: Flavors Week and Thanksgiving Meal Riverview Café Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Cafeteria Special Offerings: Flavors Week and Thanksgiving Meal Riverview Café Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T20:47:57.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFZQYjFmM2ZlVzQybXB6dk9BQmZoTG5ZYUJoUFFWb0doaloxbnN5azVOMVlIRlJSd1hUeWpQNVVfRzJwT2wyQjl5TVNMaE5qbHJzcDFYM1pQanV0Z2g1ck5xYUJqTVEzQkNYQVlSS2ZJakVVR3dSRXBtd1hWUzJmUzRNeHBNZi16RW9CTnI5bGRlUnJEWnZQeFhlaXNfd0NXQ3QyS0pER0ZCd2tOb2NHWWVURVNvajhBVi1OY05vdXYtcU84?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
+  "id": "ac5fcbdc5a79",
+  "title": "cop31_lldcs_flyer_-_from_awaza_to_antalya_-_13_november_2026.png | Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States",
+  "summary": "cop31_lldcs_flyer_-_from_awaza_to_antalya_-_13_november_2026.png | Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States Welcome to the United Nations",
+  "content": [
+   "cop31_lldcs_flyer_-_from_awaza_to_antalya_-_13_november_2026.png | Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "cop31_lldcs_flyer_-_from_awaza_to_antalya_-_13_november_2026.png | Office of the High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T20:46:17.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZQXk1eFJ0Uzk4UV9ZVDd3bzVUYUE4c0c2U3NXWXJXWkhBZTB3MF9QMkZ6RHZiejNiRkNnU25Ud25tYkNhMHZRXzhtMmw?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un",
+   "unfccc"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
+  "id": "9a177dbd89ed",
+  "title": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
+  "summary": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
+  "content": [
+   "INLD leader alleges regional bias in Haryana’s medical faculty pay policy"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T20:38:34.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/haryana/inld-leader-alleges-regional-bias-in-haryanas-medical-faculty-pay-policy/article71836351.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 56
+ },
+ {
+  "id": "1ef11fe94782",
+  "title": "risk_signals_banner_2.png",
+  "summary": "risk_signals_banner_2.png Welcome to the United Nations",
+  "content": [
+   "risk_signals_banner_2.png Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "risk_signals_banner_2.png Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T20:36:44.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsQkVFajZDaVk1TGhNcmxOUzBYMkNkY195SmhDMmVmeTZlenB5Y3k3SXMxcjN3SG1BZGxvV1F5djE2M2Q5LTlNcA?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
   "id": "4e20c51d473a",
   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
   "summary": "U.S. President Donald Trump’s reluctance to release more documents related to the disgraced financier and sex offender Epstein has stoked speculation about what is in the files",
@@ -608,6 +1433,54 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 72
+ },
+ {
+  "id": "53a37c29d131",
+  "title": "UNEP names four ocean conservation leaders as its 2026 Champions of the Earth",
+  "summary": "UNEP names four ocean conservation leaders as its 2026 Champions of the Earth Welcome to the United Nations",
+  "content": [
+   "UNEP names four ocean conservation leaders as its 2026 Champions of the Earth Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "UNEP names four ocean conservation leaders as its 2026 Champions of the Earth Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T20:17:22.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUFiQ2NPTjRObE52SHVaZ1FRWl9LaTJXVFppYWkwRjdlZEcxT29GZWs2LWRUc1B3TnVHYVpVcWo1dzJqMGEwc1o0V0QxWU9rNmVLU0ozQUlmazJwQzMybW5hYmVIYnRuQmR6VUUwZkJ2RGQ3UWtibWVMY0ZRd0xMOTIxQTV0U0FZTjR1VGVBdWZDRUpXc182RXM4YVI0VDg?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 7,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 70
  },
  {
   "id": "0eee250d6eaa",
@@ -703,6 +1576,102 @@
   "priority_score": 70
  },
  {
+  "id": "ea6fde180ebb",
+  "title": "Daniel \"The Bull\" Amokachi",
+  "summary": "Daniel \"The Bull\" Amokachi Welcome to the United Nations",
+  "content": [
+   "Daniel \"The Bull\" Amokachi Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Daniel \"The Bull\" Amokachi Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T19:55:37.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VMjY1a1NKSmFhUlBadlZYdWdTYUNTSElyWnVmY01lcmtwU2EzQkg3WWxpaDJwQkdQbHJoeE1TOWtYQ2JycTNNZA?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
+  "id": "e2a708740979",
+  "title": "Khalida Popal",
+  "summary": "Khalida Popal Welcome to the United Nations",
+  "content": [
+   "Khalida Popal Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Khalida Popal Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T19:54:21.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04RFNWdmp2bU1yWE53T0o1SnFWanVVU1luaFJCcl9nM3lWQ3dYNDBnVTBJTFk5MktIZjA5eVNHWlpDWlhUMndaaA?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 69
+ },
+ {
   "id": "1e7c421dae4e",
   "title": "Punjab Trials Identify High-Yielding Hulless Barley Lines Across Three Sites",
   "summary": "Punjab Trials Identify High-Yielding Hulless Barley Lines Across Three Sites Bioengineer.org",
@@ -746,6 +1715,51 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 58.5
+ },
+ {
+  "id": "abe8590a23ce",
+  "title": "Degree, with a side of dowry",
+  "summary": "India’s educated elite haven’t abandoned dowry; they’ve just priced their sons higher because of their education. Sometimes the demands are in gold; sometimes, they’re given a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments, writes Radheshyam Jadhav",
+  "content": [
+   "India’s educated elite haven’t abandoned dowry; they’ve just priced their sons higher because of their education. Sometimes the demands are in gold; sometimes, they’re given a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments, writes Radheshyam Jadhav"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [
+   "Sometimes the demands are in gold; sometimes, they’re given a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments, writes Radheshyam Jadhav"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T19:48:28.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 57
  },
  {
   "id": "bb731171f870",
@@ -793,6 +1807,54 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 73.5
+ },
+ {
+  "id": "e74f9414b16f",
+  "title": "RBI cancels registration of 36 NBFCs",
+  "summary": "RBI cancels registration of 36 NBFCs Cityairnews",
+  "content": [
+   "RBI cancels registration of 36 NBFCs Cityairnews"
+  ],
+  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
+  "keyFacts": [
+   "RBI cancels registration of 36 NBFCs Cityairnews"
+  ],
+  "examinerAngles": [
+   "Which institution announced it and under which Act?",
+   "What is the exact rate / figure announced?",
+   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
+  ],
+  "category": "economy",
+  "tags": [
+   "RBI"
+  ],
+  "published_at": "2026-12-19T19:39:25.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Cityairnews",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pMWxUMjBlVFBRNkI0TnNiT1hCV2I2UllQX21CelNiOHVuT0FGcFFDb3lWdGozMFR4Tll5OEhwZUJvZHRXSTl0ZTltQ0lMeWtvYzNabE5pa201ak91azh5a2hZUWwzLWhxNkZSLVlzcVdLbjR6Slc2TFVaUHY?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "rbi"
+  ],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 63
  },
  {
   "id": "e9d926a25e8f",
@@ -1616,6 +2678,51 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 55.4
+ },
+ {
+  "id": "b6fa58b6cda5",
+  "title": "Geoff Dyer, Tishani Doshi explore intersections of music, literature, and physicality",
+  "summary": "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hindu Lit for Life.",
+  "content": [
+   "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hindu Lit for Life."
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [
+   "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hindu Lit for Life."
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T18:28:27.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/geoff-dyer-tishani-doshi-explore-intersections-of-music-literature-and-physicality/article71836115.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
  },
  {
   "id": "c6bf13f4eb83",
@@ -2613,6 +3720,49 @@
   "priority_score": 60.4
  },
  {
+  "id": "9c28c9af92f9",
+  "title": "India rejects Pakistan’s claim over ‘civilian killing’ at border: ‘Intruder opened fire first’",
+  "summary": "India rejects Pakistan’s claim over ‘civilian killing’ at border: ‘Intruder opened fire first’",
+  "content": [
+   "India rejects Pakistan’s claim over ‘civilian killing’ at border: ‘Intruder opened fire first’"
+  ],
+  "whyMatters": "Defence items are tested through exercise/system names, participating countries and locations.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "defence",
+  "tags": [
+   "defence"
+  ],
+  "published_at": "2026-12-19T17:22:18.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 55.9
+ },
+ {
   "id": "63aa7862acab",
   "title": "Man held over AI-generated tiger image triggering panic in Nellore village",
   "summary": "Man held over AI-generated tiger image triggering panic in Nellore village",
@@ -2748,6 +3898,49 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 59.9
+ },
+ {
+  "id": "8321573076d9",
+  "title": "‘Your land, culture, traditions are for sale’: Rahul Gandhi’s broadside against BJP in Goa",
+  "summary": "‘Your land, culture, traditions are for sale’: Rahul Gandhi’s broadside against BJP in Goa",
+  "content": [
+   "‘Your land, culture, traditions are for sale’: Rahul Gandhi’s broadside against BJP in Goa"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T17:05:23.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/rahul-gandhi-goa-speech-section-39a-land-row-cash-for-jobs-pramod-sawant-11013099/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
  },
  {
   "id": "760a8c9d2dbc",
@@ -3066,6 +4259,49 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 52.9
+ },
+ {
+  "id": "21b1ebbdca7f",
+  "title": "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured",
+  "summary": "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured",
+  "content": [
+   "Christmas shoppers ambushed in Manipur’s Kangpokpi; one dead, 2 injured"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T16:47:09.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/kuki-zo-woman-killed-two-injured-in-manipur-kangpokpi-ambush-parallel-firing-at-sinakeithei-ukhrul-11013091/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
  },
  {
   "id": "311c3d6e656a",
@@ -4987,6 +6223,49 @@
   "priority_score": 53.9
  },
  {
+  "id": "7ae1448d447e",
+  "title": "In Ladakh, a protected Himalayan ibex was hunted. Five people are now under arrest",
+  "summary": "In Ladakh, a protected Himalayan ibex was hunted. Five people are now under arrest",
+  "content": [
+   "In Ladakh, a protected Himalayan ibex was hunted. Five people are now under arrest"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T15:36:24.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/ladakh-police-arrest-five-himalayan-ibex-poaching-yulchung-leh-11013042/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
   "id": "b49eb579427b",
   "title": "‘Keralam government will take over land in Kinalur marked for AIIMS’",
   "summary": "No foreclosure proceedings will be taken up against those who had availed themselves of bank loans earlier, says Balussery MLA V.T. Sooraj",
@@ -5406,6 +6685,49 @@
   "priority_score": 65.9
  },
  {
+  "id": "f0058907edc9",
+  "title": "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage",
+  "summary": "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage",
+  "content": [
+   "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T14:47:53.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/fog-grounds-mallikarjun-kharge-greater-noida-misses-uttarakhand-roorkee-rally-sabotage-claims-11013026/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
+ },
+ {
   "id": "9a344280644a",
   "title": "RBI Policy Preview: Next Rate Cut Could Be On The Anvil",
   "summary": "RBI Policy Preview: Next Rate Cut Could Be On The Anvil NDTV Profit",
@@ -5787,6 +7109,54 @@
   "priority_score": 65.4
  },
  {
+  "id": "9e69220d7e22",
+  "title": "sheila_pres.jpg",
+  "summary": "sheila_pres.jpg Welcome to the United Nations",
+  "content": [
+   "sheila_pres.jpg Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "sheila_pres.jpg Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T14:26:43.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RU0ZfQTFXUlZFQ1AzUG5zZmM4QTFuQ2I2d3RZYWhZcWVyS00tOWtXOFhiNFlqUFAxQVZDVUJLdDd4VjlibXZUOQ?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 65.9
+ },
+ {
   "id": "8e6840beab61",
   "title": "RBI governor flags need to reach people outside formal financial system",
   "summary": "RBI governor flags need to reach people outside formal financial system Business Standard",
@@ -6069,6 +7439,49 @@
   "priority_score": 65.9
  },
  {
+  "id": "227beb2a5eff",
+  "title": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
+  "summary": "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta",
+  "content": [
+   "Voter roll vs citizenship row: FIR lodged against Sonia after Delhi court order, Congress calls it vendetta"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T13:56:59.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/delhi-police-registers-fir-against-sonia-gandhi-after-court-order-over-illegal-voter-list-enrolment-11012989/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
+ },
+ {
   "id": "4f9a38d1e76d",
   "title": "Modi’s shoes to Rahul Gandhi’s jacket: When politicians’ attire became a talking point",
   "summary": "Modi’s shoes to Rahul Gandhi’s jacket: When politicians’ attire became a talking point The Indian Express",
@@ -6304,6 +7717,49 @@
   "priority_score": 65.9
  },
  {
+  "id": "dfd71af803cf",
+  "title": "‘Sheer political vendetta’: Congress on court order to file FIR against Sonia Gandhi",
+  "summary": "‘Sheer political vendetta’: Congress on court order to file FIR against Sonia Gandhi",
+  "content": [
+   "‘Sheer political vendetta’: Congress on court order to file FIR against Sonia Gandhi"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T13:13:44.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
   "id": "1a43be8ab903",
   "title": "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population- Moneycontrol.com",
   "summary": "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population- Moneycontrol.com LinkedIn",
@@ -6356,6 +7812,50 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 61.4
+ },
+ {
+  "id": "c81256201439",
+  "title": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
+  "summary": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
+  "content": [
+   "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores"
+  ],
+  "whyMatters": "Environment items link to conventions, protected areas and laws — note names and locations.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which convention / protected area is involved?",
+   "Where is it located and why is it notable?",
+   "Which law governs it?"
+  ],
+  "category": "environment",
+  "tags": [
+   "environment"
+  ],
+  "published_at": "2026-12-19T12:57:37.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/sc-nbwl-asks-ntca-frame-guidelines-4g-mobile-towers-tiger-reserves-11012938/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 6
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
  },
  {
   "id": "d34de380f0f7",
@@ -6447,6 +7947,49 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 52.4
+ },
+ {
+  "id": "660469f3496c",
+  "title": "‘They will run a tractor over J&K’: Mehbooba backs NC on nominations, questions Omar’s silence",
+  "summary": "‘They will run a tractor over J&K’: Mehbooba backs NC on nominations, questions Omar’s silence",
+  "content": [
+   "‘They will run a tractor over J&K’: Mehbooba backs NC on nominations, questions Omar’s silence"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T12:45:10.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/jk-assembly-nominations-mehbooba-mufti-pdp-nc-support-11012923/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
  },
  {
   "id": "29decbba8fe9",
@@ -7400,6 +8943,97 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 77.9
+ },
+ {
+  "id": "0cae5e9dd297",
+  "title": "Retired DSP’s son found dead at Bihar Congress MP Tariq Anwar’s Patna residence",
+  "summary": "Retired DSP’s son found dead at Bihar Congress MP Tariq Anwar’s Patna residence",
+  "content": [
+   "Retired DSP’s son found dead at Bihar Congress MP Tariq Anwar’s Patna residence"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "obituaries",
+  "tags": [
+   "obituaries"
+  ],
+  "published_at": "2026-12-19T11:48:58.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/retired-police-officer-son-found-dead-at-congress-mp-tariq-anwar-guest-house-in-patna-bihar-11012886/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 50.9
+ },
+ {
+  "id": "19034dc217e8",
+  "title": "What does it mean to be human in an age increasingly shaped by AI?",
+  "summary": "What does it mean to be human in an age increasingly shaped by AI? Welcome to the United Nations",
+  "content": [
+   "What does it mean to be human in an age increasingly shaped by AI? Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T11:44:01.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQamRrejI1UHBkXzI4bGgxa0lHR3VoZFZDMkZUM3R3YXBmSmJiT3NPMDNpbllnYVFKZkE1ODlnQnhtY1RfVWFyblpZT1pqM29GN2dQZDg5V2hkT29oaUFPb0hqd2YwTUhNbVVaYlFQM2FlM1ZtWG9PT0Z0OGk2NTBBdHJTMWt3SmlaNGpCYQ?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 65.9
  },
  {
   "id": "064c82c10551",
@@ -8667,6 +10301,49 @@
   "priority_score": 64.4
  },
  {
+  "id": "49aaf62a0e8d",
+  "title": "Visually impaired students booked amid laptop, scholarship standoff in Dehradun",
+  "summary": "Visually impaired students booked amid laptop, scholarship standoff in Dehradun",
+  "content": [
+   "Visually impaired students booked amid laptop, scholarship standoff in Dehradun"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T10:30:13.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/dehradun-visually-impaired-students-protest-fir-11012805/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
+ },
+ {
   "id": "63abcd1f4980",
   "title": "LiveLaw Gujarat High Court Monthly Digest: November 2026",
   "summary": "LiveLaw Gujarat High Court Monthly Digest: November 2026 Live Law",
@@ -9328,6 +11005,99 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 65.9
+ },
+ {
+  "id": "b620d454c5be",
+  "title": "Why women must shape peace",
+  "summary": "Why women must shape peace Welcome to the United Nations",
+  "content": [
+   "Why women must shape peace Welcome to the United Nations"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Why women must shape peace Welcome to the United Nations"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-19T09:58:36.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2xOcHhRaWRBOURDb0RwN091ci1xampWZnVIVTNqbmE0Mm1RSDRCVkM1SDkyaFpPMzAwN1l3dkF6WDRYX2RHLUpfX1FxOFpsOWx6Y1E0cmpWX2F5bWRCdlo4empubUFEaUlWNFJkRjBEVnJTWEVMOUcyM3hPdk9ZZW1BSGNHeUV0R0w2anZ2R0pfa1U?oc=5",
+    "quality": 9
+   }
+  ],
+  "source_quality": 9,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 7
+  },
+  "legal_relevance": 2,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 65.9
+ },
+ {
+  "id": "ab3d989f84ed",
+  "title": "Olivier Savin Appointed CEO of Safran Power Units",
+  "summary": "Olivier Savin Appointed CEO of Safran Power Units https://hrtoday.in/",
+  "content": [
+   "Olivier Savin Appointed CEO of Safran Power Units https://hrtoday.in/"
+  ],
+  "whyMatters": "Appointments are tested as person → post → predecessor and the appointing authority.",
+  "keyFacts": [
+   "Olivier Savin Appointed CEO of Safran Power Units https://hrtoday.in/"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "appointments",
+  "tags": [
+   "appointments"
+  ],
+  "published_at": "2026-12-19T09:54:07.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "https://hrtoday.in/",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VU1NSRE4xZkl4X0FTaW4wTm1fdjFaejYwWDYxT1I0UFItMzBRNGQtSlVrWEdBVC1mdkpSMHFqdXBVVS1UUVFacDNqLUJPaHVNMXhkdmtNWWZVa2F5SkZ6TzVrcC1VbGdwQ0xBQjRSNy1ZSG1MRy0ycw?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 7,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 6,
+   "ssc": 8
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 9,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 58.4
  },
  {
   "id": "cd5b66377ae2",
@@ -10408,6 +12178,49 @@
   "priority_score": 69.9
  },
  {
+  "id": "0c019950694a",
+  "title": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
+  "summary": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
+  "content": [
+   "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T08:46:50.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/tamil-nadu-ammonia-leak-tiruvallur-ngt-report-migrant-workers-11012604/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
   "id": "e27061b11451",
   "title": "Education service and lease arrangements in India: The structure is sound only if the operations are",
   "summary": "Education service and lease arrangements in India: The structure is sound only if the operations are",
@@ -10728,6 +12541,11 @@
     "name": "ANI News",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHlqQ3dFYUhoUkNQa0cxaTBLbUpNWXVEV2pwZVFWZ2hMNUZkLVpRVFA1VGlUMHdDWlQ0QVR2UlZrcHVwOEk2UWFieWM2dm41MTl4UkRYbWdQMFlXQ1VyXzRUUkhfeEU4c1RKNzA4ZjctUU5QQjd5Z29UUi03VjI1dmZYUjdKNG1udm5wT1REcHNqekppNU9XQnFFQnp2UHBId09KMFdURVV4dGFKSTdPYmlydkpvQTJpaUpYMFQtWjROWHg3elNPQkJRTkpPTWdyMC02enpn?oc=5",
     "quality": 5
+   },
+   {
+    "name": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFp6blp1TldzQjJWQnNxaFpKMHpLV2RPMDNIZDZtbGF4SXppNnpoZWdjYUVlVFRVQzlJQnpKZHpaMVNXb1hVUHhNSm5BOVdnWjhFck9fcG54TnViYkJ3UEpGYWNTZ3lqRS1PZE5JVDFUUlhvWWk4QzdLMUc4bFdZcFRpemh5c21ZczlNblV5NWZxbnhOSVkxX3ZmdTlrLW1hUGhJckJEcHltS1A4b2Fn?oc=5",
+    "quality": 5
    }
   ],
   "source_quality": 8,
@@ -10748,6 +12566,49 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 64.4
+ },
+ {
+  "id": "a3894bab2069",
+  "title": "BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’",
+  "summary": "BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’",
+  "content": [
+   "BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T08:22:02.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/bjp-fumes-over-rahul-gandhis-rs-1-65-lakh-shoes-jibe-at-pm-modi-wants-to-be-in-news-11012663/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
  },
  {
   "id": "da5d3b2bfbb3",
@@ -11861,6 +13722,11 @@
     "name": "bfsi.economictimes.indiatimes.com",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSS01aGJfb29fRUxTeHRtV1h1b09JYXJTbkhYX0U1ZDViZ3RJaFZMLXRlRllhYURLM0wyTElKTWVDOWk1b2MtNENxQmw2YjBjN0hGRk5wUGxteHlZOGo5a3VKS0xNaXVvRWN1S2RfM0lSRnFOYXVYUmprMlBGRmMzTGEwX2RlaUFLOWxSU0pEcUNwQlIzcmxDMFFoMEQwNjViWVlSWWNGVGtFTTl1ZjVvd2ItU1oxVXhnRWNxNTRMcGp4SnAzNF9jWkIwanZLaFd3MWIzNXhXN09OeU13Rnhv0gHkAUFVX3lxTE5UQVdxb1d3ODZXcVhQUkQ0YUE0OE9SWXRfSnB2LTF1bm1oM0QxRlQ5djVfeTFXMU95NDdqcEp2SHJmcTRGWkNiZ0xES3VWdmd3akZtZ3kycE9zQklUYjFSb3N0b25rbjVYUkg4VVRWMTBEMXBqZUZiYWJwRXpWN0c3azAzUnhMajFCSkxHdDZBMVdWNFl6REJrWXhpMzhBTWJrNGVQX1RZVlZVWF9oOXozdzdTcTdHWUtWOWNaRndxaHl4U19tNlVOd2tUYUMxdEFBbEZ2RzV0SlpEMGJZYUFFdVc1eg?oc=5",
     "quality": 5
+   },
+   {
+    "name": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlFoRk5XY1BhMGxuR0lXY2ZYMzRjU2xNNVAyX2k0UHRnYVpabUxMMTVKYzJMUTYwUXdqUGJscTZBVDZSYTJaakZzTnNvQUh5UUhaTDJEOVh0QmlLcGgzSnp1Z2tjd2VrVklNMG1ZajBxS1MxYlRxVVB6M256TFhXdUpXNWx6WkttVERIVFIwZ1FTV2NMblRfdnVVdk9hdjZpZXFPMzI3dUY0NndGbktRWF9pQ2tvUU8wZ1F0dUxn?oc=5",
+    "quality": 5
    }
   ],
   "source_quality": 5,
@@ -12636,6 +14502,49 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 69.9
+ },
+ {
+  "id": "a7ce9598bf71",
+  "title": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
+  "summary": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
+  "content": [
+   "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T05:22:38.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 7,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 54.9
  },
  {
   "id": "15ee484447e3",
@@ -14510,6 +16419,53 @@
   "priority_score": 62.9
  },
  {
+  "id": "09b9aa9e11bb",
+  "title": "Army Education Corps Certificates Can't Substitute Mandatory Two-Year Diploma For Primary Teacher Post: Rajasthan High Court Full Bench",
+  "summary": "Army Education Corps Certificates Can't Substitute Mandatory Two-Year Diploma For Primary Teacher Post: Rajasthan High Court Full Bench Live Law",
+  "content": [
+   "Army Education Corps Certificates Can't Substitute Mandatory Two-Year Diploma For Primary Teacher Post: Rajasthan High Court Full Bench Live Law"
+  ],
+  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
+  "keyFacts": [
+   "Army Education Corps Certificates Can't Substitute Mandatory Two-Year Diploma For Primary Teacher Post: Rajasthan High Court Full Bench Live Law"
+  ],
+  "examinerAngles": [
+   "Which Article / Act / provision is involved?",
+   "Bench strength and which judge authored the judgment?",
+   "Which earlier case was relied on, distinguished or overruled?",
+   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
+  ],
+  "category": "legal",
+  "tags": [
+   "High Court"
+  ],
+  "published_at": "2026-12-19T04:00:12.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Live Law",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUF9wV3pXdzBzaHBVV3lKRnpBN0FTaUVsdWRaWEhIWUdyUXp6MFdUNS1kb0NPZkNEMUFLaFNMeHdUYi1MWmN0SDZ1dTk2NkZhTlZjZ3lWUGZuVmlXSnc4SlBxX3BxbTFUdnQxUzQzS1VncFhMYVV1XzZ5RWhoMUp0bkUxX1lDWGVwTWU2ZHNxMnhjSEdoNEtwLTVfQUNneExoRkZsNjNJTDQzcEZnaGx6blY0N3FLeENKaWlsRjNIQnAtdXpja1dCWTd6OGtlcFY4c2dmTE1Kd2I1R1FKZUFwamdxZUloNHpIMUE?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 7,
+   "aiat": 7,
+   "ssc": 6
+  },
+  "legal_relevance": 10,
+  "national_importance": 7,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 68.9
+ },
+ {
   "id": "13fb24d8253a",
   "title": "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0",
   "summary": "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Semicon 2.0 Press Information Bureau",
@@ -15020,6 +16976,55 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 65.9
+ },
+ {
+  "id": "5883f0911a16",
+  "title": "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against ...",
+  "summary": "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against ... Live Law",
+  "content": [
+   "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against ... Live Law"
+  ],
+  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
+  "keyFacts": [
+   "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against ..."
+  ],
+  "examinerAngles": [
+   "Which Article / Act / provision is involved?",
+   "Bench strength and which judge authored the judgment?",
+   "Which earlier case was relied on, distinguished or overruled?",
+   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
+  ],
+  "category": "legal",
+  "tags": [
+   "Supreme Court"
+  ],
+  "published_at": "2026-12-19T02:33:22.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "Live Law",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZDh1V3JBeEtuVDV0N1h1YWw3MG5rYVFSU0tHTVFnVFlILTFHdW5ob0RKVUkwbl8ycnFOTUxWTVo5cmNWdW53X1gwVWFZUGJLcnZ5YkpwNWVpak5pT3BMQUlHUTZjTWoxNlpsZ2tCU2stTlJQbEoxOVdSS19lb3pHUDFWemVrY1pjMFFOOUF2ekFqOUJ6S2RIR3kzQ0ZhYUk3c1Vmc2M4Qzh3UGhjZmM4V1dhLW8zTWpnU0tPT29zTkhzZFFfdUtEYXYwU3Zzby00VmxRdmppcFFzaWo5cGNlcU5EeEZicGhfbVduOFQ0WlR5QdIB9wFBVV95cUxQVU1zOUI3Z2pLbFFRVTNfTHd3NlZHdDRaeTJSTWoyNHByay1ZLWNGbTl1bVEzdk4wVVN6LWMzSHRIQjRYa0hrNGNiRURsUFdaMzdqMTFIbFNpUGJXMXVjLWRRMzJyS1VXMEdhWC00Qy1HSkJLWlUxdGU1NW43S0EwWmFDLU5mWnFBSUZQblpfZlB6M1FKcDhiWml5SzZrTi1KLVZsTlRHS3Y0ZXd6Nmg1M1FNbnF0d2RJcjkzLXl4a25aWlBqUGc3QkgyUS01WV9oMERTVEtsc0lSLWpPZGYtb3NIRDNjUXdFZDVXZ2F4X3FfSWRtVE1N?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 8,
+  "exam": {
+   "nlsat": 9,
+   "aiat": 9,
+   "ssc": 8
+  },
+  "legal_relevance": 10,
+  "national_importance": 9,
+  "mcq_value": 6,
+  "staticLinks": [
+   "supreme-court"
+  ],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 77.9
  },
  {
   "id": "889981dd6bba",
@@ -15722,6 +17727,50 @@
   "priority_score": 73.4
  },
  {
+  "id": "028811222a83",
+  "title": "‘Foreigners can’t decide who governs India’: Amit Shah on voter roll revision",
+  "summary": "‘Foreigners can’t decide who governs India’: Amit Shah on voter roll revision",
+  "content": [
+   "‘Foreigners can’t decide who governs India’: Amit Shah on voter roll revision"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "international"
+  ],
+  "published_at": "2026-12-19T01:30:45.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/amit-shah-world-hindu-congress-detect-delete-deport-infiltrators-voter-rolls-11012036/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 56.9
+ },
+ {
   "id": "76d5a1f24f86",
   "title": "Member “cannot wait endlessly” for refund of land pooling contribution: Delhi Consumer Commission",
   "summary": "The complainant, a member of the IOCL Officers Welfare Society, paid ₹5100 as membership and ₹17 lakhs in total as advance for her share of land for a flat in Delhi. After the AGM decision of 22 August 2019, she gave a no-objection-cum-withdrawal declaration on 23 September 2019 and sought a refund with interest. When her notice of 31 August 2020 went unheeded, she filed the complaint on 12 October 2020. The post Member “cannot wait endlessly” for refund of land pooling contribution: Delhi Consumer Commission…",
@@ -15844,6 +17893,49 @@
    {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/news/national/telangana/salar-jung-museum-a-past-of-riches-a-future-of-ideas/article71828643.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
+  "id": "9a45c9f10db4",
+  "title": "Birthday trip to Punjab ends in tragedy for 3 Jammu medical college students",
+  "summary": "Birthday trip to Punjab ends in tragedy for 3 Jammu medical college students",
+  "content": [
+   "Birthday trip to Punjab ends in tragedy for 3 Jammu medical college students"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T01:18:04.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/kathua-medical-college-mourns-trio-killed-in-fog-related-mishap-11012089/",
     "quality": 8
    }
   ],
@@ -16140,6 +18232,49 @@
   "priority_score": 53.9
  },
  {
+  "id": "e34885774e8c",
+  "title": "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught",
+  "summary": "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught",
+  "content": [
+   "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T00:49:17.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/21-arrested-for-storming-vandalising-chhattisgarh-assembly-11012084/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
   "id": "86683f3cc952",
   "title": "Bengal mine blast: The pitfalls of handing closed coal mines to private operators",
   "summary": "Bengal mine blast: The pitfalls of handing closed coal mines to private operators The Indian Express",
@@ -16183,6 +18318,93 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 53.9
+ },
+ {
+  "id": "e1180cce7f80",
+  "title": "‘More people are developing dementia because of air pollution’: Dr Randeep Guleria, former director of AIIMS",
+  "summary": "‘More people are developing dementia because of air pollution’: Dr Randeep Guleria, former director of AIIMS",
+  "content": [
+   "‘More people are developing dementia because of air pollution’: Dr Randeep Guleria, former director of AIIMS"
+  ],
+  "whyMatters": "Environment items link to conventions, protected areas and laws — note names and locations.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which convention / protected area is involved?",
+   "Where is it located and why is it notable?",
+   "Which law governs it?"
+  ],
+  "category": "environment",
+  "tags": [
+   "environment"
+  ],
+  "published_at": "2026-12-19T00:09:32.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/more-people-are-developing-dementia-because-of-air-pollution-dr-randeep-guleria-former-director-of-aiims-11012134/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 6
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
+  "id": "c3f0dcc1bb30",
+  "title": "Deported from Baku, Jhanvi sent to NIA custody with Lawrence gang member",
+  "summary": "Deported from Baku, Jhanvi sent to NIA custody with Lawrence gang member",
+  "content": [
+   "Deported from Baku, Jhanvi sent to NIA custody with Lawrence gang member"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-19T00:07:22.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/deported-from-baku-jhanvi-sent-to-nia-custody-with-lawrence-gang-member-11012139/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
  },
  {
   "id": "c130a4ea1c9c",
@@ -16231,6 +18453,92 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 59.9
+ },
+ {
+  "id": "004366833c5d",
+  "title": "India, US navies sign pact for submarine rescue assistance",
+  "summary": "India, US navies sign pact for submarine rescue assistance",
+  "content": [
+   "India, US navies sign pact for submarine rescue assistance"
+  ],
+  "whyMatters": "Defence items are tested through exercise/system names, participating countries and locations.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "defence",
+  "tags": [
+   "defence"
+  ],
+  "published_at": "2026-12-18T23:57:19.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 5,
+  "exam": {
+   "nlsat": 5,
+   "aiat": 4,
+   "ssc": 5
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 5,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 55.9
+ },
+ {
+  "id": "4e1a30a19340",
+  "title": "Horizon Europe Framework: €93.5 bn EU fund opens doors to Indian research and innovation",
+  "summary": "Horizon Europe Framework: €93.5 bn EU fund opens doors to Indian research and innovation",
+  "content": [
+   "Horizon Europe Framework: €93.5 bn EU fund opens doors to Indian research and innovation"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-18T23:54:10.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/horizon-europe-framework-fta-plus-india-to-get-eu-fund-for-research-innovation-from-jan-11012140/",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
  },
  {
   "id": "d4b8da73ffc6",
@@ -16303,6 +18611,49 @@
    {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 4,
+  "exam": {
+   "nlsat": 4,
+   "aiat": 3,
+   "ssc": 4
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 53.9
+ },
+ {
+  "id": "3022d0016995",
+  "title": "Only a quarter of over 650 ‘antiquities’ returned by US are antiquities: ASI report",
+  "summary": "Only a quarter of over 650 ‘antiquities’ returned by US are antiquities: ASI report",
+  "content": [
+   "Only a quarter of over 650 ‘antiquities’ returned by US are antiquities: ASI report"
+  ],
+  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
+  "keyFacts": [],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "national",
+  "tags": [
+   "national"
+  ],
+  "published_at": "2026-12-18T23:11:05.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/india/antiquities-returned-by-us-less-than-100-years-old-archaeological-survey-of-india-report-11012121/",
     "quality": 8
    }
   ],
@@ -26595,6 +28946,51 @@
   "priority_score": 55.9
  },
  {
+  "id": "470d1dbf45ae",
+  "title": "Budget 2027: Why India's STT Hike Could Rank Among the Biggest Financial Policy Mistakes of 2026",
+  "summary": "Budget 2027: Why India's STT Hike Could Rank Among the Biggest Financial Policy Mistakes of 2026 SMEStreet",
+  "content": [
+   "Budget 2027: Why India's STT Hike Could Rank Among the Biggest Financial Policy Mistakes of 2026 SMEStreet"
+  ],
+  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
+  "keyFacts": [
+   "Budget 2027: Why India's STT Hike Could Rank Among the Biggest Financial Policy Mistakes of 2026 SMEStreet"
+  ],
+  "examinerAngles": [
+   "Which person / place / institution / number can be asked?",
+   "What is the static-GK link?"
+  ],
+  "category": "reports",
+  "tags": [
+   "reports"
+  ],
+  "published_at": "2026-12-18T12:56:15.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "SMEStreet",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzNfRkd0dzVpOVFWUGVodXNVMm9qQ05Kb1ptY3VUclQySUYwT21aQnJWclBGQ0ZVdEpHMGh1eUdyU2JaSHJ6SXBadGIxSjNVdW1ia0ZDdk1fYUJ6ejRuaWpNYzNlMXBfeWxzX2YyQVBLZlFzZFF3bFZ5QkNpczk1NDRralRLQnlUQk1CQnVvaEpNSzNpZFhZNTZhWXZIYnJOZmp5TldNbVpoaURCZEJEbnQ1ZXNja3VCVGkwNlhwUktGQUFjdmRGb3VaNXRIRUQyRHZaV0pSWdIB1wFBVV95cUxPZzNfRkd0dzVpOVFWUGVodXNVMm9qQ05Kb1ptY3VUclQySUYwT21aQnJWclBGQ0ZVdEpHMGh1eUdyU2JaSHJ6SXBadGIxSjNVdW1ia0ZDdk1fYUJ6ejRuaWpNYzNlMXBfeWxzX2YyQVBLZlFzZFF3bFZ5QkNpczk1NDRralRLQnlUQk1CQnVvaEpNSzNpZFhZNTZhWXZIYnJOZmp5TldNbVpoaURCZEJEbnQ1ZXNja3VCVGkwNlhwUktGQUFjdmRGb3VaNXRIRUQyRHZaV0pSWQ?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 8,
+  "exam": {
+   "nlsat": 8,
+   "aiat": 7,
+   "ssc": 9
+  },
+  "legal_relevance": 2,
+  "national_importance": 4,
+  "mcq_value": 10,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 59.9
+ },
+ {
   "id": "cde8b7db4957",
   "title": "Generic Lenacapavir India Launch: Hetero, Dr Reddy’s Gear Up",
   "summary": "Generic Lenacapavir India Launch: Hetero, Dr Reddy’s Gear Up eHealth Magazine",
@@ -34205,6 +36601,54 @@
   "priority_score": 54.4
  },
  {
+  "id": "8b879ea5647b",
+  "title": "Security Council Press Statement on the Death of Nepali Peacekeepers from the United Nations Disengagement Observer Force (UNDOF) | United Nations Peace Operations",
+  "summary": "Security Council Press Statement on the Death of Nepali Peacekeepers from the United Nations Disengagement Observer Force (UNDOF) | United Nations Peace Operations UN Peacekeeping",
+  "content": [
+   "Security Council Press Statement on the Death of Nepali Peacekeepers from the United Nations Disengagement Observer Force (UNDOF) | United Nations Peace Operations UN Peacekeeping"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Security Council Press Statement on the Death of Nepali Peacekeepers from the United Nations Disengagement Observer Force (UNDOF) | United Nations Peace Operations UN Peacekeeping"
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "UN"
+  ],
+  "published_at": "2026-12-18T08:00:00.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "UN Peacekeeping",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaEw0WWZxeWFyWVk2bjlfVFhPWTZmRXA2OWdDTDhhQzYzZEtJdFItZ2JoaU0xQ0V3QlRaWGUyV19EdndTM1NjQjRiWnVzWHVvU2NvdS1tRHJxdnpNV0xEMXpKeXYwTzVQaEFJMkxXUklGMV8zNksxZXNRSjgtM0wzRGprTlk2eDNacUFsV1NNY29BUk1JbHlaSnF4aHB5dWlTT3dCblFFblZqUFFmTkdNMGN4ZlZyaGp3a3FkRnRrb01ubUJTTGdWSHh0ZUZZeFYybzVaVTZjZFBMT0lDcmdnVTQ2RlRlNUYydEtuYk5TVE5tNWVldTVOd29kZWdfS0phVmpr?oc=5",
+    "quality": 5
+   }
+  ],
+  "source_quality": 5,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 6,
+   "aiat": 5,
+   "ssc": 6
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [
+   "un"
+  ],
+  "legalLinks": [],
+  "verified": false,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 52.9
+ },
+ {
   "id": "f2c6fd3845d0",
   "title": "PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat",
   "summary": "PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat Press Information Bureau",
@@ -36207,6 +38651,52 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 54.4
+ },
+ {
+  "id": "146177c89c4f",
+  "title": "When iodine’s discovery was finally announced…",
+  "summary": "Over 200 years ago, it took around two years for the discovery of iodine to be officially announced. While there was unanimous agreement as to who the discoverer was, the same could not be said about who identified it as an element. A.S.Ganesh tells you the discovery story of iodine that includes Napoleon and a star-cast of chemists to rival the Avengers…",
+  "content": [
+   "Over 200 years ago, it took around two years for the discovery of iodine to be officially announced. While there was unanimous agreement as to who the discoverer was, the same could not be said about who identified it as an element. A.S.Ganesh tells you the discovery story of iodine that includes Napoleon and a star-cast of chemists to rival the Avengers…"
+  ],
+  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
+  "keyFacts": [
+   "Over 200 years ago, it took around two years for the discovery of iodine to be officially announced."
+  ],
+  "examinerAngles": [
+   "Where is the HQ of the organisation / which countries are involved?",
+   "What is India’s connection or stand?",
+   "When was the agreement / grouping formed?"
+  ],
+  "category": "international",
+  "tags": [
+   "international"
+  ],
+  "published_at": "2026-12-18T06:54:44.000Z",
+  "created_at": "2026-12-19T23:52:38.215Z",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/science/when-iodines-discovery-was-finally-announced/article71719829.ece",
+    "quality": 8
+   }
+  ],
+  "source_quality": 8,
+  "relevance_score": 6,
+  "exam": {
+   "nlsat": 6,
+   "aiat": 5,
+   "ssc": 6
+  },
+  "legal_relevance": 2,
+  "national_importance": 6,
+  "mcq_value": 6,
+  "staticLinks": [],
+  "legalLinks": [],
+  "verified": true,
+  "ai_generated": false,
+  "is_demo": false,
+  "priority_score": 57.4
  },
  {
   "id": "850f0b8acaea",
@@ -370152,2584 +372642,5 @@
   "ai_generated": false,
   "is_demo": false,
   "priority_score": 57.1
- },
- {
-  "id": "0e915a2d13b1",
-  "title": "India oil imports: Why Russian crude is losing ground to Gulf oil",
-  "summary": "India oil imports: Why Russian crude is losing ground to Gulf oil The Indian Express",
-  "content": [
-   "India oil imports: Why Russian crude is losing ground to Gulf oil The Indian Express"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "India oil imports: Why Russian crude is losing ground to Gulf oil The Indian Express"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "economy"
-  ],
-  "published_at": "2026-11-30T11:37:05.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUxPZHJoWmdROFNPNFlCdTd0VUdpZFFPWFNJX203ZkJqUlRrQ0RZQk1oVVpoTGZNZnI5R1JrYU1qdW5vUzlVSnJWSzJVZDM1cjljT0daQXA1R1dJZy1EWjF3a25qLUZ0S3NtQWpYaGZkUDlfQ2V1TFZzZ2VqVkROYmlsMWdCUFlvbGZNOGxYc2tOTnlETkQyREZBWVZ5blI3bnNHOFptLUNqai04ZVg4dVlTdEhTYkdEWjlYZ21R0gG-AUFVX3lxTE5VTE9kcmhaZ1E4U080WUJ1N3RVR2lkUU9YU0lfbTdmQmpSVGtDRFlCTWhVWmhMZk1mcjlHUmthTWp1bm9TOVVKclZLMlVkMzVyOWNPR1pBcDVHV0lnLURaMXdrbmotRnRLc21BalhoZmRQOV9DZXVMVnNnZWpWRE5iaWwxZ0JQWW9sZk04bFhza05OeURORDJERkFZVnluUjduc0c4Wm0tQ2pqLThlWDh1WVN0SFNiR0RaOVhnbVE?oc=5",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 46.6
- },
- {
-  "id": "7a5f714c55c0",
-  "title": "Odisha gets second interim DGP in six months amid row over top post",
-  "summary": "Odisha gets second interim DGP in six months amid row over top post The Hindu",
-  "content": [
-   "Odisha gets second interim DGP in six months amid row over top post The Hindu"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Odisha gets second interim DGP in six months amid row over top post The Hindu"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "legal"
-  ],
-  "published_at": "2026-11-30T11:33:28.000Z",
-  "created_at": "2026-12-01T15:59:16.340Z",
-  "sources": [
-   {
-    "name": "The Hindu",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR21JVWxnSmJYUUJYUG5taWt1NW0xU3VTOUV2SjQxVF82blNHOTVUWHU3SmplNUQ2dXdtMVBXN08wQXJwZTQydG90cXdhNEU1RVlrM1RLVmxSMVNWQ0tidmZBazVseDB4MVBEYWl1RHBFMG5ZNVkzUklvRXZNN2oxbG9HeXFmOHFJMW00bXMzUmJ4VVFoeXNhR2VPanNZY1RsYXpoX2VveWdSOFVQRGdscmdhNzZZamktaXpqeWlPMWp1eDBRV0VCR054akF5UdIB1AFBVV95cUxQcXNYcDh4WmZaSWd4MEVhUDZUV0NFU3Q3LXh6dGx1bHZKOVRXcjdqczFmNmlfSUFwSmExbTRRbm1iNGM2YlB3WlJqUFJWWDFLa1JvZ0hSWXZ6MzUxV0hNckdYUkJWZFpwcjZTZFAwZkdOUmhQOEdvOXZib0ZtNEdwU2RsaHROc253SWpQOGlha19lLXQ5c0hEV3NmV1Jsd3RvSUl0UGV4YVNxVE4wN2t4al9CS29NTy1pdmJJQ3dnQV9MdlZFcDMzWDJnTk9mSlJtdnFNOQ?oc=5",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 8,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 58.6
- },
- {
-  "id": "be966f80f96c",
-  "title": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
-  "summary": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting www.pib.gov.in",
-  "content": [
-   "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T11:31:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xMVc3ZTZnLVFTLWQ1V1ZGcEFWU0YwU2I1cWRZcVV1WnZMQ3RQb0VjYWhGUi1ySHFyZU9GQTJBUm1yQ1M2YXVVdkR2UkI5WFVCTTlHT0hPNGtfZm5IT21wMTNRd2hDc09mbDdJ?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 5,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.6
- },
- {
-  "id": "b6a685ac8b4a",
-  "title": "Fifth IBA India Litigation and ADR Symposium 2026 calls for global legal collaboration, AI and the rule of law",
-  "summary": "The Fifth IBA India Litigation and ADR Symposium 2026 commenced in New Delhi, bringing together legal professionals and experts to discuss cross-border legal collaboration, artificial intelligence, the rule of law and emerging developments in litigation and alternative dispute resolution. The post Fifth IBA India Litigation and ADR Symposium 2026 calls for global legal collaboration, AI and the rule of law appeared first on SCC Times.",
-  "content": [
-   "The Fifth IBA India Litigation and ADR Symposium 2026 commenced in New Delhi, bringing together legal professionals and experts to discuss cross-border legal collaboration, artificial intelligence, the rule of law and emerging developments in litigation and alternative dispute resolution. The post Fifth IBA India Litigation and ADR Symposium 2026 calls for global legal collaboration, AI and the rule of law appeared first on SCC Times."
-  ],
-  "whyMatters": "Science & technology items are tested through the mission/technology name, the agency and the headline milestone.",
-  "keyFacts": [
-   "The Fifth IBA India Litigation and ADR Symposium 2026 commenced in New Delhi, bringing together legal professionals and experts to discuss cross-border legal collaboration, artificial intelligence, the rule of law and emerging developments in litigation and alternative dispute resolution.",
-   "The post Fifth IBA India Litigation and ADR Symposium 2026 calls for global legal collaboration, AI and the rule of law appeared first on SCC Times."
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "scitech",
-  "tags": [
-   "scitech"
-  ],
-  "published_at": "2026-11-30T11:30:50.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "SCC Online Blog",
-    "url": "https://www.scconline.com/blog/post/2026/11/30/fifth-iba-india-litigation-adr-symposium-2026-global-legal-collaboration-ai-rule-of-law/",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 6
-  },
-  "legal_relevance": 5,
-  "national_importance": 4,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 47.6
- },
- {
-  "id": "0119e396d8f8",
-  "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
-  "summary": "Prosecutors at the International Criminal Court will argue that killings in his deadly crackdown on drugs amounted to crimes against humanity. If convicted, he would face a maximum sentence of life imprisonment",
-  "content": [
-   "Prosecutors at the International Criminal Court will argue that killings in his deadly crackdown on drugs amounted to crimes against humanity. If convicted, he would face a maximum sentence of life imprisonment"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "Prosecutors at the International Criminal Court will argue that killings in his deadly crackdown on drugs amounted to crimes against humanity."
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "sports",
-  "tags": [
-   "sports"
-  ],
-  "published_at": "2026-11-30T11:26:32.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Hindu",
-    "url": "https://www.thehindu.com/news/international/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc/article71760576.ece",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 4,
-  "exam": {
-   "nlsat": 4,
-   "aiat": 3,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 9,
-  "staticLinks": [
-   "icc"
-  ],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 42.1
- },
- {
-  "id": "5be00307660e",
-  "title": "Allahabad High Court Quashes UPPSC PCS 2024 Result, Orders Fresh Mains; Selected Candidates To Continue...",
-  "summary": "Allahabad High Court Quashes UPPSC PCS 2024 Result, Orders Fresh Mains; Selected Candidates To Continue... Live Law",
-  "content": [
-   "Allahabad High Court Quashes UPPSC PCS 2024 Result, Orders Fresh Mains; Selected Candidates To Continue... Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Allahabad High Court Quashes UPPSC PCS 2024 Result, Orders Fresh Mains; Selected Candidates To Continue..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "High Court"
-  ],
-  "published_at": "2026-11-30T11:20:47.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM2ljRHllbnNmN25iM2ZoSUV3VDgwOFoxUWtKNDV6YXNzczI4b0RGRWhQdXRZTG56YTJkSUtoME5tSmFwc1VadEg0SHNISXJ3WUlCM0Jkd1Nqclh5Z1B3TEdyMk5VS1pqN3ZudHRGajdRMG9DdUpvZ1dMRTNIYmJtQVNNQXdUaWxlQ0dPZHRKTDdKTnlodG5YazBwOTdzZlFzSFRUTmRxeUlzTkI0OGJfR19jTkVFMFdtbG5VNVNUWTdUQ1dVbS1nclRTRzBITWtNdmtKWHdiYUhiQVXSAeABQVVfeXFMTWZfQ3ZScGlGdUVncGJLbjRXeXhHSUJIWHdrQkp6ZE5MQlk2cDRHMmRzMllZMVF2al9ocnJsU3J6LVpKTldVSWVOSGw4bjJyNS0wUWJnaW5NRjhOZG9rNTlBZDZKSjBsTlhkbk51V1o2d2RTZzBzZ3p4bF9WcDBFWEw3M0VTUEpkQVFUUzJEMXU0Z09xM2pxczhtOWlFWU1fdTU4R3hLTmhTeDktR2pkWFRFTTZNX0IzdzBtMjYta2NVRmxnRUhicW5jRnZEWC1NbFJMelN0ZVNGWFlmN3JvNnM?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 10,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 58.1
- },
- {
-  "id": "e55d7500610d",
-  "title": "Reserve Bank of India eases daily CRR norm to 90% amid liquidity crunch",
-  "summary": "Reserve Bank of India eases daily CRR norm to 90% amid liquidity crunch Retail Banker International",
-  "content": [
-   "Reserve Bank of India eases daily CRR norm to 90% amid liquidity crunch Retail Banker International"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "Reserve Bank of India eases daily CRR norm to 90% amid liquidity crunch Retail Banker International"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "RBI"
-  ],
-  "published_at": "2026-11-30T11:15:02.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Retail Banker International",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPREZIQ1JSQzk2aVpqdHZrM3NFZ3RrejYwaXgtRUcxeHFsYkpzWUctd1E3dnhwQnJnLWI2cWNkN3pjd3RPcWtfMEJPTnhNalRZVThITG5yNGRNVl9jajdSNzVtczBRckxIalVoUnE1eENRenJhakVtdUhOSU5ESDdFYXlWWU1Ndw?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [
-   "rbi"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 43.1
- },
- {
-  "id": "69025306140c",
-  "title": "RBI Monetary Policy: Rate hike likely, economists divided between 25 and 50 bps",
-  "summary": "RBI Monetary Policy: Rate hike likely, economists divided between 25 and 50 bps Fortune India",
-  "content": [
-   "RBI Monetary Policy: Rate hike likely, economists divided between 25 and 50 bps Fortune India"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "RBI Monetary Policy: Rate hike likely, economists divided between 25 and 50 bps Fortune India"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "RBI"
-  ],
-  "published_at": "2026-11-30T11:11:50.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Fortune India",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmtmZ0c3RFpZdXhMMHJLSE5LVzVYSFMzdGZIaE1lcmxNUE5RVkpEeXF2TS1pUU0teVpCUlllTnVReTYtN0FmcjZ2bFZWMTN2V0VuMGloUUZvdEZYY0NqU2ZpNXI4ZUVJSnk5X1BfLWF2al9uODdhS1ZROERTZzVkYk1QVmpwbUVqb0ptU2E0TEZhaWNlYnRYMDdzY05uQVBXODE4aWpIV0R4T2VNcXdmQk5DZElFQkhZeEg4NVF30gHLAUFVX3lxTFBWT3hoNDZLb1hsM0RpTGVsdi12RTNDZlpEUVRraXM4N1dEWUF1ejVKYkEtM1BRckhVNjB0VEtQb1N3TlR1MUNONUJKeXdGX3A1RkNUYkYxZ0R0S1JQc1FvTXNYNVVyYmFEWkpQSU5aX3BqaVNWX0ZhdUZKWE5YWWRkRTl0UEQtdXoxeTVNUTkyOVJqTjljUGx3bFVOUWRTa2I2cEhickR2NHhJNXhfejZuUHR3emliOEU0T2V5S1J4RGhEZXg3V0hjZjgw?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 8,
-  "staticLinks": [
-   "rbi"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 50.1
- },
- {
-  "id": "6585a569e02b",
-  "title": "Delhi Riots: High Court Grants 15 Days Interim Bail To Shahrukh Pathan Who Pointed Gun At Cop",
-  "summary": "Delhi Riots: High Court Grants 15 Days Interim Bail To Shahrukh Pathan Who Pointed Gun At Cop Live Law",
-  "content": [
-   "Delhi Riots: High Court Grants 15 Days Interim Bail To Shahrukh Pathan Who Pointed Gun At Cop Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Delhi Riots: High Court Grants 15 Days Interim Bail To Shahrukh Pathan Who Pointed Gun At Cop Live Law"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "High Court"
-  ],
-  "published_at": "2026-11-30T11:10:11.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcVVHbnM5VnVua2ZGWFFmTl9YNW0yZFFFc1dCYkN0azB1eW9EcW1ZQUFxQXIzSm15VDQ1ajh1Wkd6bk5DRG9ja0tXYXNIMl96Q0JfOFlZT18xZnNDUGJPWWp0VVFxem9OcHpOZmtCMldBSnFFaXRkYW5BaV9QNmczUGxIZDZaYnk0X2JXUzJIdXhpOWdvbm5qZjI1dks0eWJyZ29QcXYzZ1k5cEJURWg2ZWRZNmxWNUZnYWREZzJEQkc2QXZBejRuZmduWHFSR1FQQkJmeXV2SUdOSVZudFZiR05TUUTSAeoBQVVfeXFMT1ZOSmktemZyNFZJTExzLU84dEh5bzRGMnFlQXhUQzg4bVp5akc1eTFMVjdyVlcwc19VM29BdjdvSjNJRjFVaHR2MnF1TGprRkNxc3pZQXI2dnhDbG95cU1JUG13cWFSVGFpWEhCS0pVN2xTQ1E1Z2FJNlJWUjlIcU03X3RBV2xzOGZjdmUzbDlPY0VfQnhHZ1lPZk5NRUs2aFVWYk5XbncxRC12T1BxOWVXandtOGxhbU5GTVhDbmxTY1RXbHZRTTRjamJnN2UyMEZVNjE1OS1pLVJtcUVPYkoybnBNbVh3Wlh3?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 10,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 58.1
- },
- {
-  "id": "a775a26ebefc",
-  "title": "Monthly Review of Accounts of Government of India up to October 2026(FY 2026-27)",
-  "summary": "Monthly Review of Accounts of Government of India up to October 2026(FY 2026-27) www.pib.gov.in",
-  "content": [
-   "Monthly Review of Accounts of Government of India up to October 2026(FY 2026-27) www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "Monthly Review of Accounts of Government of India up to October 2026(FY 2026-27) www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T11:10:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxOURFcUQxeG53MzFIRWJzR2FrazJYeTJaS1ZpcFI2clJJd3g3djd2TjRSQnUtNGFoenBpUEFDYVN5M2FZUElzTklHczdTMVhWSmpfOGhMcHZaZm42UjZ2UVYtVUtRYWVzYmxZ?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 8,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 51.6
- },
- {
-  "id": "b3654ef3b64c",
-  "title": "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects",
-  "summary": "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects pib.gov.in",
-  "content": [
-   "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T11:07:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvZ1BzQldXQ19HdTZ6TG9yR2pPRFR5Qk5BOGpmUnFUMVN6UUdtS2RTUUN1QjA5dmk5VkZKMlIyQjl3WkdvVmJpUkZHamJRZ1BKTk44d3k1MXFVWDhqLWxSN191cVQxRk5KRzNHWmFCcDYxYjctYUhLWEpuVGw?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 49.6
- },
- {
-  "id": "14a7cf7f2b96",
-  "title": "TRAI releases amendments to three regulations on interconnection matters",
-  "summary": "TRAI releases amendments to three regulations on interconnection matters pib.gov.in",
-  "content": [
-   "TRAI releases amendments to three regulations on interconnection matters pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "TRAI releases amendments to three regulations on interconnection matters pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T11:06:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZ1RoclVEQllWTnhGLTFidks0UnF0NjhUemJMZFZYT1dCc25ZbHhUaklkREJTNjlUX2wxS2FuanB6SnVxcWx0Q0RWNVd3emdCN0VQVjJyUUJkVTlYZ0JwWDJvMXotV2hPdkIw?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 5,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.6
- },
- {
-  "id": "36027dc93fa1",
-  "title": "Tata Group leads Brand Finance India list at $33.6 billion",
-  "summary": "Tata Group leads Brand Finance India list at $33.6 billion Multibagg AI",
-  "content": [
-   "Tata Group leads Brand Finance India list at $33.6 billion Multibagg AI"
-  ],
-  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
-  "keyFacts": [
-   "Tata Group leads Brand Finance India list at $33.6 billion Multibagg AI"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "reports",
-  "tags": [
-   "reports"
-  ],
-  "published_at": "2026-11-30T11:04:58.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Multibagg AI",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVBPVE1tUWtzT3VrUVU2YjFfZmtWcGctZjJ1Nm1MR29uUVJXMEpXSW5VT0xfOTN1dnR4QTBiU2JuSEttRjlLNVZtRXVPUmlDdGNPLWtZS1VDLWNPc1JYdnpndHdnbHR3dGhwX2N1SkUxVHc1RXA0NVR2bHZheTd2ejRMM3VFVDlIYmVnQ1ZWNGJxV181OWJ0Y3FhOHhmUU5FbUE?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 6,
-   "aiat": 5,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 10,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 44.6
- },
- {
-  "id": "a319eedae88f",
-  "title": "DGTS, MZU celebrates Constitution Day 2026 with All-India Webinar on ‘Constitutional Values, Constitutionalism & the Road Ahead’",
-  "summary": "DGTS, MZU celebrates Constitution Day 2026 with All-India Webinar on ‘Constitutional Values, Constitutionalism & the Road Ahead’ www.pib.gov.in",
-  "content": [
-   "DGTS, MZU celebrates Constitution Day 2026 with All-India Webinar on ‘Constitutional Values, Constitutionalism & the Road Ahead’ www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "DGTS, MZU celebrates Constitution Day 2026 with All-India Webinar on ‘Constitutional Values, Constitutionalism & the Road Ahead’ www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T11:02:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HWFE4SVJBY2VRbTQxS2hxWnRPcTZCX2F1anhpNE1ydXhHTlZycEt6emN3S1NwSzNldTctNWI0eHJ3WEhYS1NJdGsyV2FLME5KeURCUllHM0tHX25la2JaS1pYRGNuOGlkX01r?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 5,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 55.1
- },
- {
-  "id": "3509ae4b7c69",
-  "title": "Department of Drinking Water & Sanitation (DDWS) organises 13th Edition of Sujal Gram Samvad: Voices from the Grassroot under JJM 2.0",
-  "summary": "Department of Drinking Water & Sanitation (DDWS) organises 13th Edition of Sujal Gram Samvad: Voices from the Grassroot under JJM 2.0 www.pib.gov.in",
-  "content": [
-   "Department of Drinking Water & Sanitation (DDWS) organises 13th Edition of Sujal Gram Samvad: Voices from the Grassroot under JJM 2.0 www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "Department of Drinking Water & Sanitation (DDWS) organises 13th Edition of Sujal Gram Samvad: Voices from the Grassroot under JJM 2.0 www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T11:00:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Tc3JNeTFDbWlLallzSXJoSUhoUzRzRWVNTTZaVnk1Z1Q0eEVGcEt2M0dod0xuVGNnUmJzWHhJUEJXYjBqZVRKeVJQd2gtU3dsWlFyQVgySUYxTVpUN1RGdklFc0xialV2ek1V?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 50.6
- },
- {
-  "id": "580819b6f6f6",
-  "title": "UPSC Launches Revamped Website with AI-Powered Translation into 22 Indian Languages and Accessibility Tools",
-  "summary": "UPSC Launches Revamped Website with AI-Powered Translation into 22 Indian Languages and Accessibility Tools www.pib.gov.in",
-  "content": [
-   "UPSC Launches Revamped Website with AI-Powered Translation into 22 Indian Languages and Accessibility Tools www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "UPSC Launches Revamped Website with AI-Powered Translation into 22 Indian Languages and Accessibility Tools www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T10:58:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxcTJkSVFOQXVqR2pJY0htOUtuQXdOd3dmQlk3VWJmdmY1eE5GNUJtRmhjUzNWNkpBUW1hd2ZyLVFramZJeHd3WGZNNmwzcF9nSWh0SERtNFBKajJtM2MyXzBPNHQ5Qk4xbGs0?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [
-   "constitution-bodies"
-  ],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 50.6
- },
- {
-  "id": "5272ae4f5b6f",
-  "title": "Money Market Operations as on November 29, 2026",
-  "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS@ --> Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money** 0.00 - - II. Term Money@@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS@ --> RBI OPERATIONS@ --> RBI Operations@ Auction Date Tenor (Days) Maturity…",
-  "content": [
-   "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS@ --> Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money** 0.00 - - II. Term Money@@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS@ --> RBI OPERATIONS@ --> RBI Operations@ Auction Date Tenor (Days) Maturity…"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS@ --> Money Markets@ Volume (One Leg) Weighted Average Rate Range A.",
-   "Overnight Segment (I+II+III+IV) 0.00 - - I.",
-   "Triparty Repo 0.00 - - III.",
-   "Repo in Corporate Bond 0.00 - - B."
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "RBI"
-  ],
-  "published_at": "2026-11-30T10:55:00.000Z",
-  "created_at": "2026-11-30T08:09:11.862Z",
-  "sources": [
-   {
-    "name": "RBI",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64067",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 8,
-  "mcq_value": 8,
-  "staticLinks": [
-   "rbi"
-  ],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 59.1
- },
- {
-  "id": "7d9003c4645c",
-  "title": "Newly appointed J-K advocate general calls on L-G, CM",
-  "summary": "Newly appointed J-K advocate general calls on L-G, CM ThePrint",
-  "content": [
-   "Newly appointed J-K advocate general calls on L-G, CM ThePrint"
-  ],
-  "whyMatters": "Appointments are tested as person → post → predecessor and the appointing authority.",
-  "keyFacts": [
-   "Newly appointed J-K advocate general calls on L-G, CM ThePrint"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "appointments",
-  "tags": [
-   "appointments"
-  ],
-  "published_at": "2026-11-30T10:51:06.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "ThePrint",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVVzbkJWRUwxUEd6aVpTcDlxSHdjNXhkUzRuWHVicUtaZk1TMS12Y1lSUW9zZmZOSDRSY3FTM1F2Nkt0LXNfblU0cWV0UGQ2bHRlTDVDZV9ndUZ5UnByZV9WYTh2eGVOY1BkSklYZjVqUVJkaW9DOE1hYUJMYkREQnlSUjktMUswUW56R3NUa0thV1BFV0HSAZYBQVVfeXFMUEFVc25CVkVMMVBHemlaU3A5cUh3YzV4ZFM0blh1YnFLWmZNUzEtdmNZUlFvc2ZmTkg0UmNxUzNRdjZLdC1zX25VNHFldFBkNmx0ZUw1Q2VfZ3VGeVJwcmVfVmE4dnhlTmNQZEpJWGY1alFSZGlvQzhNYWFCTGJEREJ5UlI5LTFLMFFuekdzVGtLYVdQRVdB?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 8
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 8,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 45.6
- },
- {
-  "id": "87297d19a75a",
-  "title": "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
-  "summary": "With rapid 5G adoption, India’s 5G subscriptions are forecast to expand from 570 million in 2026 to 1.2 billion by 2032",
-  "content": [
-   "With rapid 5G adoption, India’s 5G subscriptions are forecast to expand from 570 million in 2026 to 1.2 billion by 2032"
-  ],
-  "whyMatters": "Science & technology items are tested through the mission/technology name, the agency and the headline milestone.",
-  "keyFacts": [
-   "With rapid 5G adoption, India’s 5G subscriptions are forecast to expand from 570 million in 2026 to 1.2 billion by 2032"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "scitech",
-  "tags": [
-   "scitech"
-  ],
-  "published_at": "2026-11-30T10:46:54.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Hindu",
-    "url": "https://www.thehindu.com/sci-tech/technology/indias-5g-subscriptions-to-hit-12-billion-and-data-usage-to-reach-77-gb-by-2032/article71760636.ece",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 6
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 43.1
- },
- {
-  "id": "a89f36dd2e60",
-  "title": "Indian Gold Lenders Drop as Regulator Steps Up Loan Risk Checks",
-  "summary": "Indian Gold Lenders Drop as Regulator Steps Up Loan Risk Checks Bloomberg.com",
-  "content": [
-   "Indian Gold Lenders Drop as Regulator Steps Up Loan Risk Checks Bloomberg.com"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "Indian Gold Lenders Drop as Regulator Steps Up Loan Risk Checks Bloomberg.com"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "economy"
-  ],
-  "published_at": "2026-11-30T10:39:55.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0twTDJTeVczczZabjNfOTVpTzJpY1d5VVNEZmo5N3dYUjdDVjg5OFlBaWI3NXgtU05XYjJLU3ZBdERVOHc0a0ZKSDN1MHh3eWFkVFk4cWJENndqNmM0bEw5WnRRT2hxTWVjelFSZkhBbEQ0N21QcHVzMkRoR3lwajY4THo4MEdBMmQ2eWdBbHZ1eWJSd0hyeGdTdVRwUGxsaWZOMmtyTENIcy0zT2ZjSUx3eUVWem9tdlpEa085XzREb0RQ?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 42.1
- },
- {
-  "id": "beb685ed3315",
-  "title": "Ashish Dengre Appointed Vice President & Head – Power Transmission at Dilip Buildcon",
-  "summary": "Ashish Dengre Appointed Vice President & Head – Power Transmission at Dilip Buildcon https://hrtoday.in/",
-  "content": [
-   "Ashish Dengre Appointed Vice President & Head – Power Transmission at Dilip Buildcon https://hrtoday.in/"
-  ],
-  "whyMatters": "Appointments are tested as person → post → predecessor and the appointing authority.",
-  "keyFacts": [
-   "Ashish Dengre Appointed Vice President & Head – Power Transmission at Dilip Buildcon https://hrtoday.in/"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "appointments",
-  "tags": [
-   "appointments"
-  ],
-  "published_at": "2026-11-30T10:37:42.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "https://hrtoday.in/",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMnhMVGVzLUdxNTlsR2tGd1BJNDA4V2JjS2NrempJcEg0RHFfNjloaE9zSmJOQjV0dGVVOFd5NXNzdE02X1d3bVBzdFkxUDFPb1pLV1pQQXNXQTRId1RGTVJhdG5LMTBNU1RrVFlTQzhTanU5cWp3VUpyNldYSmpueW82YzhKaTN3UmJiY29iQkZ0X0FQRzA5ZXdlLVVCMzk4dFE?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 8
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 9,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 46.6
- },
- {
-  "id": "d3d41e556e0e",
-  "title": "Why India is facing an unprecedented feed crisis",
-  "summary": "Why India is facing an unprecedented feed crisis The Indian Express",
-  "content": [
-   "Why India is facing an unprecedented feed crisis The Indian Express"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "Why India is facing an unprecedented feed crisis The Indian Express"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T10:37:40.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcExHT0NxdzRUZzBKR3kxdlZKbHRaRWdfZG83aWJKSWtXeGF4OUQwS3BlamRPVTc0U0FQMlZ3YXZITUU1R09PeHhhV083Mk9nVTJsb01xWmNURlM1aXhNR0NiN25hYmpmSW40WmxUNFVVTW5Sak5jRFBHcElLTDhYc0ZTV2Q1YXk2VllZX2xWMkZmN1JncThacnFtNWxWN1NYSGhGMTdFaXpxSUVpenRFZ0xBSGFQa09PM0dtd1lTaHV1dU80QnZwaUtB0gHQAUFVX3lxTE9sckdzZFAzeVV1UXV1d21PQ09QSWEza1prMUhYN2dONjE4NnBiak02Zkl3Q3loX1FmMlRnbFl2ODE2N2x2bkV5WHRjV2k0SFFJb09ldjFpVGFZdno4NE93UG1SakFOMEV6SUI0MFhaSkxseGtHNVlEMlpHcW0wSXF0VlV6SkZwU3pTSW15cDB6Zi1YOTZmdUhRS2NfYVZZZURrZzBHcWtJWUtqRmxmblZoUFlCclY2M281THYzRDJReVRwVXRFTV9kWGVKWkdOYkE?oc=5",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 4,
-  "exam": {
-   "nlsat": 4,
-   "aiat": 3,
-   "ssc": 4
-  },
-  "legal_relevance": 2,
-  "national_importance": 6,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 42.1
- },
- {
-  "id": "e6f269c93d35",
-  "title": "Building Knowledge",
-  "summary": "Building Knowledge United Nations Development Programme",
-  "content": [
-   "Building Knowledge United Nations Development Programme"
-  ],
-  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
-  "keyFacts": [
-   "Building Knowledge United Nations Development Programme"
-  ],
-  "examinerAngles": [
-   "Where is the HQ of the organisation / which countries are involved?",
-   "What is India’s connection or stand?",
-   "When was the agreement / grouping formed?"
-  ],
-  "category": "international",
-  "tags": [
-   "UN"
-  ],
-  "published_at": "2026-11-30T10:34:13.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "United Nations Development Programme",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEllb3NHTlNnQmpDSmhZWUpFaWFQSDNuLTg1OElpUTh1RjAzR0QzdHZpMEo3NVlfWlFJRnl2dUFXTzNVa3RpdmhGcXlRcEwyTDQ2TUZLNUlSNzI0SVJoMngyMWUyeXAtM1RsRmQwdFRjbHJGdVZQZlNsYzU2LUM3dG5GSExVTWNETHpGbHhNQQ?oc=5",
-    "quality": 9
-   }
-  ],
-  "source_quality": 9,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [
-   "un"
-  ],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 54.1
- },
- {
-  "id": "071a0bef9dc4",
-  "title": "Cases That Made Law | Can you accept an offer you didn’t know existed? Understanding Lalman Shukla v. Gauri Datt 1913 SCC OnLine All 242",
-  "summary": "Cases That Made Law is a series by SCC Times that revisits landmark judgments and the legal principles they established. This edition explores a seemingly simple question with far-reaching consequences: Can a person accept an offer they did not know existed? More than a century ago, the Allahabad High Court confronted this question in a dispute involving a promised reward and, in doing so, clarified foundational principles governing offer, acceptance, and consideration. The post Cases That Made Law | Can you accept…",
-  "content": [
-   "Cases That Made Law is a series by SCC Times that revisits landmark judgments and the legal principles they established. This edition explores a seemingly simple question with far-reaching consequences: Can a person accept an offer they did not know existed? More than a century ago, the Allahabad High Court confronted this question in a dispute involving a promised reward and, in doing so, clarified foundational principles governing offer, acceptance, and consideration. The post Cases That Made Law | Can you accept…"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Cases That Made Law is a series by SCC Times that revisits landmark judgments and the legal principles they established.",
-   "More than a century ago, the Allahabad High Court confronted this question in a dispute involving a promised reward and, in doing so, clarified foundational principles governing offer, acceptance, and consideration.",
-   "The post Cases That Made Law | Can you accept…"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "High Court"
-  ],
-  "published_at": "2026-11-30T10:30:39.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "SCC Online Blog",
-    "url": "https://www.scconline.com/blog/post/2026/11/30/lalman-shukla-v-gauri-datt-acceptance-without-knowledge-of-offer/",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 68.6
- },
- {
-  "id": "f28e41632434",
-  "title": "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27",
-  "summary": "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27 www.pib.gov.in",
-  "content": [
-   "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27 www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27 www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T10:30:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6b1NOczFLSExlR3kyYVVIdElJbEN3QS1IbFl1YWoyNmxBdmdRMjVzMXZxSFdLQ1p0R3g4RzlJcHV6WUJyWTFEc1FMRE5ab1JYYVI4WkR3TUp3SUZ0ZUZ0RHJRcWF6dzNkWDM0?oc=5",
-    "quality": 10
-   },
-   {
-    "name": "pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xWGU3aHhfOHdtRHJjVVduUjJoNlhQMVZvclhKRWVCVXA4d1doNmxFOGJzYzI0TkhlVWx1d2ZocDRtMDE1WC1zTF9Xajl5Z2N0WUFkZzdkZndBcGdPdDJ0OHd0QUZUUjF3Yi1J?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 50.6
- },
- {
-  "id": "c271dbe1fcc8",
-  "title": "Release of Trial Overall Index of Services Production (ISP) along with sub-sectoral indices for September 2026 (Base Year 2024–25)",
-  "summary": "Release of Trial Overall Index of Services Production (ISP) along with sub-sectoral indices for September 2026 (Base Year 2024–25) www.pib.gov.in",
-  "content": [
-   "Release of Trial Overall Index of Services Production (ISP) along with sub-sectoral indices for September 2026 (Base Year 2024–25) www.pib.gov.in"
-  ],
-  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
-  "keyFacts": [
-   "Release of Trial Overall Index of Services Production (ISP) along with sub-sectoral indices for September 2026 (Base Year 2024–25) www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "reports",
-  "tags": [
-   "reports"
-  ],
-  "published_at": "2026-11-30T10:30:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rbV9FVHY5TzJkOXl5b1Y2RGFWZ1ZBSHdqQkNMY3p1X1hRaVlOSExtSTAzVlFxME9xYTl2N1c0Tm9SaTZKREMxNTZWZlFkUW96TFZ3QnRJb3BtcEtnUV9TakM3QmV6YU10bWtV?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 8
-  },
-  "legal_relevance": 2,
-  "national_importance": 5,
-  "mcq_value": 10,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 56.6
- },
- {
-  "id": "156e193d463a",
-  "title": "Supreme Court Clears Hockey India Elections For December 5, Recalls Show-Cause Notices Against Odisha...",
-  "summary": "Supreme Court Clears Hockey India Elections For December 5, Recalls Show-Cause Notices Against Odisha... LawBeat",
-  "content": [
-   "Supreme Court Clears Hockey India Elections For December 5, Recalls Show-Cause Notices Against Odisha... LawBeat"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Supreme Court Clears Hockey India Elections For December 5, Recalls Show-Cause Notices Against Odisha..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T10:25:50.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "LawBeat",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZThPa1Q0N29wb2hXWS1iQ0t2c3hYUFU1c3p2MjJYRXYwcTBqN1pWaVQwN1duSUtQTHV0WFNtbmlaVjFGb3lGNUpKVzdDMzdnVDNCMVplajF3OGZ5bXhGS1hKVS10eVBYaUEyOHMxVWVvd0w5ZTFEb1VuVDlwWFBtcjRxaEEzenc4SWVzYUdXU1B0REg0bkllZjhDYzN0TnIxZXNESGV4V2xUVW0yc3hZZmVBb1A0UE0zbS1kSzJqWTN6QnJsRXhOblh5d2pLMnNCS0Vja084cF9XMWN2aTIzNTVrM3h1UdIB6wFBVV95cUxPS0RQRHB6bHhYaXVNVjU0a1JsVm9lNlZhRng0M3RQRUZhSzlGcWtsR2VQUGMxbmNjM3FINHlhNlFiRFR0dWRpWFJrejJOUGR3ZUc3MzhVcmU2OWVRUHdvbmRmZ0pQSi16YVJVSFAyczZ2VEtaVjNaemtuZVhxV05SQ0RfRXk3dGtwTGM2MGpLMGxDLV9aR05QaE45MHJhNWhuMnBNRTJQNWYxMF9MZmhObG1DeWdFNklSYmJiWlpLZnVqdzZIVE9TV1E3bS1XaldNWWNYTmxCOEhxYmxoUmo3ZmxIWmoxZ3JaZVZB?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 7,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 67.1
- },
- {
-  "id": "608b8696565f",
-  "title": "Delhi Riots: High Court Issues Notice On Accused's Plea For Permission To Travel To Ghaziabad For Law...",
-  "summary": "Delhi Riots: High Court Issues Notice On Accused's Plea For Permission To Travel To Ghaziabad For Law... Live Law",
-  "content": [
-   "Delhi Riots: High Court Issues Notice On Accused's Plea For Permission To Travel To Ghaziabad For Law... Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Delhi Riots: High Court Issues Notice On Accused's Plea For Permission To Travel To Ghaziabad For Law..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "High Court"
-  ],
-  "published_at": "2026-11-30T10:19:55.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGo5MC1mNVlzcmpBWUI4TDhCeEwzaTh2YUZBalFsVklaNDNIWlZ2OEpJYVRNRGlfWWJrLUFxS0x4OEVQVnBid256WkFhOXRaQWhiaUI3N3hYWk5MWHd4OFBIRGlVRkRvaXRMaUhZSUw4SkFhc0lnZVFEaGw0eTd1YkR6MHBmTmN0T3BhbEdUZVVSbTBJZEZiRFd6bURKN2JScUJiQTJGTWwwZ3FLT0h5REdmeUE0bjlvX0dKWjJuaGNaTElSeE9JVnU4RjBrbXVvSTRiaVY5NVlLNmlmSndUN0h5QXJRT19EOFRWVlV0VThSVFkxZ000NtIB_gFBVV95cUxON0NYS29vMFBEOUJ4TDMxSXBSY2ZiSU05NTBmUG54N0NRWlZ2YU1lZnpsdUtwQk9SSE1QMXdVdDdLTE4zRjM4UUVremU1WGh6Nm9hMmxSOVp0bHZzV1NaMVpTNlVfaFhQU3ViVE5xcW5GUVF6eGRNV1lqUDdleHRXMnZ3b3BDU2c2Um0tZ0NabzVqS1BYRjJ2eFBObUJPWXlnRGFJX1VPek5yandVYlVHV0gycm1BUXRlN3FoUktPM3VxV3h0X3dBZGIwdXhNYWtNVU42WFJtY3NpWTFwWHZnYlV3ekZjSEs5eWFJamR3TFZmeE5KR0NJb1c5dzRVZw?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 10,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 57.1
- },
- {
-  "id": "1ab7d8de7884",
-  "title": "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over...",
-  "summary": "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over... Live Law",
-  "content": [
-   "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over... Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T10:18:43.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPejR2ejhJMkxBQ2I5clN6TjlFVGZraU5PZkNBVXdaR25XQThyRlUtWnc1OHJSaHVRdEdXVDQ1SGZ2S1FnWjJuZ3drVkwwTXZfVHZwVEFHMm1ZdHczWkdEX0dxM1o2eXNleWlpbWM0OWpBWHJ1dEtCNXREVUszS3lTNDI0WV8zbXd1YW0waFJzRlhNbjB2WWdwV3NqSWVkcm5FTVRrTTA4aWQtVG9LNnFLMGlJUEd3dm5yZjFpa3hNZlNLN0tSZm1HY19HeDZXWVJXZ0RVN0oxZURmWl9GX1NZSFlCdjA1NVM0TVJYdWRVZEw3OVVodi1tOUI1SlRseG0tckZSVl9ZQ3dpVHZrTG5fMnIyUzR4bnZCS0HSAZ8CQVVfeXFMTUtsUEJwdEtjX29XaFNiZDN5NDgxazFxbVp5QkJqcDFRdU80MXhSTDNjcjEtRkI4RHdQYnhFLUpiYVRkcXdhNERBQ01tSzFURzk5UWlCa1F2MGhmUElMZWNZdmpxbnlZT2lwSGl1N1J0OE1fRjNGMDN3XzlUN2RjMk9zQUJDTVpzclJGWUxiWnpGSHk0NndSMGdkbWxnenFjWGFqcUczb0YwMDJQX19ES1puLW94V0g1dmEzYkhHMlptb2VHcUVYUTQwYndfVlRJTkE3LUt1SlhUU2t2MFRWX0tiLXpQR1dXUmlRa0lKZUNDNTN4ZUJhajBrMFh5RFRNR0ZUc0hVNkpaWTRhUVdxcnd1Z3RFbUpXOUpqTkczR1E?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 6,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 66.1
- },
- {
-  "id": "cb2e34fded81",
-  "title": "NRI's US court victory upheld in India; Kerala HC rejects man's appeal, upholds Rs 1 crore recovery",
-  "summary": "NRI's US court victory upheld in India; Kerala HC rejects man's appeal, upholds Rs 1 crore recovery The Times of India",
-  "content": [
-   "NRI's US court victory upheld in India; Kerala HC rejects man's appeal, upholds Rs 1 crore recovery The Times of India"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "NRI's US court victory upheld in India; Kerala HC rejects man's appeal, upholds Rs 1 crore recovery The Times of India"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "legal"
-  ],
-  "published_at": "2026-11-30T10:12:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOFdzU0dyYXJxbUltOVNwejlzN21lQ0YyY210ZzFCS2NYTWg5cnVIUFhPSXZaYXBWMTA5VzlwSTJlaXNkTDZZZ0Z3WExfdXk3OFlkeDE0QU13amV6TVEwMlVMOHdsdmk1S253amUzcWlqSnBVMThJTk5iZkJkODBja19odG41d0xfNGxJRENMQkJ1WUhhSTdSU1FBbk5hZ0F6SnhRQkN1QW85RWdRWFR4U3BwNFB6YV9vWVVYSGFGb2NpMkZGU3MtTVJBS3dGTXYteHhqQnFOcmcwMERmNlBtaE05MmFRN04tcTlqajlYc2JWc1JUSU8wM0ZEZmjSAYICQVVfeXFMUDNoR0tMTEYzTWowckhETXNJbndLdnhDVWMxbXg5TXRiN2hHTXJqa1F6RFl3THA5NjBEQ2cyTGtaaDF4d2tmVzZmM3d4R3BwWFpmdkFrQTJyY3lQb1pDdmxXQXlwa2JjQWc4LVFMZmQ3cV9VckNOX05NM3JhRlNKeDRaUEhLRF9HdUdvelZCdUdOTW0tNlZGVmg5Q2NBNDF1TVd2SWpXTzJ6WUlIQW1IaUVwbHpqVEVsVGc0aUpKU0ZnYXNmdE1oTkM3bnZwSExaMXRQTHZ0TW1tcjNQTjVmRjVQcmxqTTVUaG9JNV9xUC1xdEFUUzhtamt3bThoUnF3eVRn?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 8,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 55.1
- },
- {
-  "id": "b9544b760a86",
-  "title": "Sebi Taps RBI to Resolve FD Rating Snag",
-  "summary": "Sebi Taps RBI to Resolve FD Rating Snag bfsi.economictimes.indiatimes.com",
-  "content": [
-   "Sebi Taps RBI to Resolve FD Rating Snag bfsi.economictimes.indiatimes.com"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "Sebi Taps RBI to Resolve FD Rating Snag bfsi.economictimes.indiatimes.com"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "RBI",
-   "SEBI"
-  ],
-  "published_at": "2026-11-30T10:10:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "bfsi.economictimes.indiatimes.com",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX29lTnE0bl95RVZObzE1dFZ0RUw0ejdlajR6VHhtWThrdHlJX3ZldXZMNXJBOTFCR2ctc0NNWTVnYVl1MTVVanY0a1F5VzNBSGpBWVN6SzZtcXo4UmdSM1I4VEVOYXNhdzRoWmVTeE9SVDd6S1pZd2tXZzhJTTJkTzNuUzNSWEdNSUp3cFBlLTlyZGtoQklJcXRLdnhFMXpBZkHSAacBQVVfeXFMTVlhUHZGSWMzUjRFdWgzWWJXejJVLUlYUmQtRkx3YXF1NDRxdHFLZV9VMkFuVEItVDAxaTVKTVlEOEVvTjNldzdqOTdjb2FiM2tVN2Y3aDFXM0dJYjh0UlJvLUdpZkVNdnVHakVvbWNmX0p6TG5FT0VSekRxTnhULU81RnN0Z3RxaWp4YmlJU0UxcjI5ZHlmMTdCVTU4WXdTeFlVRU1DT28?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [
-   "rbi"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.1
- },
- {
-  "id": "4726132294ad",
-  "title": "While responding to conflict, AMR should be a consideration alongside urgent needs: Himanshu M.",
-  "summary": "Antimicrobial resistance is now a global public health threat that cannot be ignored. In conflict zones across the world, AMR is on the rise, and spreading. This issue needs urgent attention",
-  "content": [
-   "Antimicrobial resistance is now a global public health threat that cannot be ignored. In conflict zones across the world, AMR is on the rise, and spreading. This issue needs urgent attention"
-  ],
-  "whyMatters": "Science & technology items are tested through the mission/technology name, the agency and the headline milestone.",
-  "keyFacts": [
-   "Antimicrobial resistance is now a global public health threat that cannot be ignored.",
-   "In conflict zones across the world, AMR is on the rise, and spreading."
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "scitech",
-  "tags": [
-   "scitech"
-  ],
-  "published_at": "2026-11-30T10:06:05.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Hindu",
-    "url": "https://www.thehindu.com/sci-tech/health/while-responding-to-conflictamr-should-be-a-consideration-alongside-urgent-needs-himanshu-m/article71749999.ece",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 6
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 5,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 41.1
- },
- {
-  "id": "57a8eb2832e9",
-  "title": "Property purchased in a woman’s name in a Hindu joint family is not automatically her separate property, source of funds requires adjudication: Karnataka HC",
-  "summary": "Section 14 of Hindu Succession Act, 1956 does not create an irrebuttable presumption that every property purchased in the name of a female member of a Hindu joint family must necessarily be her independent acquisition. The post Property purchased in a woman’s name in a Hindu joint family is not automatically her separate property, source of funds requires adjudication: Karnataka HC appeared first on SCC Times.",
-  "content": [
-   "Section 14 of Hindu Succession Act, 1956 does not create an irrebuttable presumption that every property purchased in the name of a female member of a Hindu joint family must necessarily be her independent acquisition. The post Property purchased in a woman’s name in a Hindu joint family is not automatically her separate property, source of funds requires adjudication: Karnataka HC appeared first on SCC Times."
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Section 14 of Hindu Succession Act, 1956 does not create an irrebuttable presumption that every property purchased in the name of a female member of a Hindu joint family must necessarily be her independent acquisition."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "legal"
-  ],
-  "published_at": "2026-11-30T10:00:27.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "SCC Online Blog",
-    "url": "https://www.scconline.com/blog/post/2026/11/30/karnataka-hc-property-purchased-womans-name-joint-family-funds-section-14-hindu-succession-act/",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 68.6
- },
- {
-  "id": "778847190c5c",
-  "title": "Supreme Court Directs Banks To Release Frozen Digital Arrest Scam Funds To Victims Within 48 Hours",
-  "summary": "Supreme Court Directs Banks To Release Frozen Digital Arrest Scam Funds To Victims Within 48 Hours LawChakra",
-  "content": [
-   "Supreme Court Directs Banks To Release Frozen Digital Arrest Scam Funds To Victims Within 48 Hours LawChakra"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Supreme Court Directs Banks To Release Frozen Digital Arrest Scam Funds To Victims Within 48 Hours LawChakra"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T09:48:34.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "LawChakra",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6dWdIakdoYjI0SlY2MzYtWk9CMTlrZkg5T1Q1QzRCUHNQekdIOUpCeHFORnltc0hOVFFrbzR2VTBNNjRTbzEwSmNHQ2x2dk42MHB2aC1Ccnh6NjJ4Y3Raek5KVk1sQTZWWlVFVXFR?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 7,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 67.1
- },
- {
-  "id": "cf1f5459992e",
-  "title": "Environmentalists say SC-appointed Aravalli panel’s final report must reflect citizens’ demands",
-  "summary": "Environmentalists say SC-appointed Aravalli panel’s final report must reflect citizens’ demands ThePrint",
-  "content": [
-   "Environmentalists say SC-appointed Aravalli panel’s final report must reflect citizens’ demands ThePrint"
-  ],
-  "whyMatters": "Appointments are tested as person → post → predecessor and the appointing authority.",
-  "keyFacts": [
-   "Environmentalists say SC-appointed Aravalli panel’s final report must reflect citizens’ demands ThePrint"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "appointments",
-  "tags": [
-   "appointments"
-  ],
-  "published_at": "2026-11-30T09:46:39.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "ThePrint",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzhzUTlNZGs4N0l0QjMtWi1PZzd5cGFKU2hoclFZcS1pQjJ5Mm5JOGRYRmxmX1dzQlBtS2VqR3dWLUxrM3hjWm5wSnZtQW5rT1dfeXNXbG04WlpuY09Mb1NUeUp3TW1tWk9PZ3Z6OEhNLWE5b2NTYWNQWUVsYjlFQ0ZGb2czWG5tMjJydi12enBONS1jLUk4Xzh2UG5YSDZLcjNXMXdFZG9rVThGRWRHR3Fob0VlbXVQS1U1eElabUszS1UyUjB2bDVhRjjSAcwBQVVfeXFMTks4c1E5TWRrODdJdEIzLVotT2c3eXBhSlNoaHJRWXEtaUIyeTJuSThkWEZsZl9Xc0JQbUtlakd3Vi1MazN4Y1pucEp2bUFua09XX3lzV2xtOFpabmNPTG9TVHlKd01tbVpPT2d2ejhITS1hOW9jU2FjUFlFbGI5RUNGRm9nM1hubTIycnYtdnpwTjUtYy1JOF84dlBuWEg2S3IzVzF3RWRva1U4RkVkR0dxaG9FZW11UEtVNXhJWm1LM0tVMlIwdmw1YUY4?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 8
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 8,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 45.6
- },
- {
-  "id": "798469c63630",
-  "title": "Pak minister’s wife crosses Attari-Wagah border: Who is allowed to use the land route?",
-  "summary": "Pak minister’s wife crosses Attari-Wagah border: Who is allowed to use the land route? The Indian Express",
-  "content": [
-   "Pak minister’s wife crosses Attari-Wagah border: Who is allowed to use the land route? The Indian Express"
-  ],
-  "whyMatters": "Defence items are tested through exercise/system names, participating countries and locations.",
-  "keyFacts": [
-   "Pak minister’s wife crosses Attari-Wagah border: Who is allowed to use the land route?"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "defence",
-  "tags": [
-   "defence"
-  ],
-  "published_at": "2026-11-30T09:40:50.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmt0YW91QXljRW9kdEstbmRDT28ySWQ5YnJydzR4eG5tRUg2VGVNcTNETVVkMWlpUVc3MG1WSHJ0WVhjTVo0b0wtbXBuUVBlUGN5d1h5Y05sdE9jV2drWndzNVQzQWZPajRmUW1obTJvODlobkJReDBmWjdOTThIZzFQMk1VQ1hlSXFvYlFPYzlacW9TRzkySmVkN1dGa25TQ1Y3ZTVNWDgzWjRBcUtsT0FIREN5bV8tMEpIS9IBwwFBVV95cUxQZnNJN0hpak55TVFNZThJNWRoTnp3LW1ONWFGOHRhTzdGRjZFWkM3OF84YVpWZDJyMlJUdmQ1dVRIUGoyTnF1b08zblVqZ1ZHQTF2anpuMVJ5d2lYU19XRFI1NnVSaXlPbU1EMndwRWpBYXQ4c3FhVS1tdWVyMll4VUotNEFkazZGYkxvSU5zQnRiWmpNbHRnY3pnNkRhNnl5WkxvWUN6UWkxYzlQU2RuMjZDVlZtRHI4bFJ0YktuRFNNNm8?oc=5",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 6,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 45.1
- },
- {
-  "id": "6d59c052269b",
-  "title": "Under the bell jar: gender, care and hidden poverty",
-  "summary": "Under the bell jar: gender, care and hidden poverty UNU | United Nations University",
-  "content": [
-   "Under the bell jar: gender, care and hidden poverty UNU | United Nations University"
-  ],
-  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
-  "keyFacts": [
-   "Under the bell jar: gender, care and hidden poverty UNU | United Nations University"
-  ],
-  "examinerAngles": [
-   "Where is the HQ of the organisation / which countries are involved?",
-   "What is India’s connection or stand?",
-   "When was the agreement / grouping formed?"
-  ],
-  "category": "international",
-  "tags": [
-   "UN"
-  ],
-  "published_at": "2026-11-30T09:40:43.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "UNU | United Nations University",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRkF4VEZMSDdEM1MybVlxZU44eHZqUGo0UWhQR19fWWFJOFFLTXBoM0dSeGliRWZQSlZaM0V3SXdXQU56WTU5QjRtX1RGTk5CMlpMN18zRjg1SXpjcDkyX3dmVHJKQ3VjUHR4N1RlQ0NWSjJVbjBvVHYwUWIyVG4yQy15aw?oc=5",
-    "quality": 9
-   }
-  ],
-  "source_quality": 9,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [
-   "un"
-  ],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 54.1
- },
- {
-  "id": "227d2fbb5480",
-  "title": "Bangladesh's Women Judges Unite in Supporting Institutional Transformation",
-  "summary": "Bangladesh's Women Judges Unite in Supporting Institutional Transformation United Nations Development Programme",
-  "content": [
-   "Bangladesh's Women Judges Unite in Supporting Institutional Transformation United Nations Development Programme"
-  ],
-  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
-  "keyFacts": [
-   "Bangladesh's Women Judges Unite in Supporting Institutional Transformation United Nations Development Programme"
-  ],
-  "examinerAngles": [
-   "Where is the HQ of the organisation / which countries are involved?",
-   "What is India’s connection or stand?",
-   "When was the agreement / grouping formed?"
-  ],
-  "category": "international",
-  "tags": [
-   "UN"
-  ],
-  "published_at": "2026-11-30T09:35:50.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "United Nations Development Programme",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXh1NGdISF9jaFZkTHhhazNTRVEwZ3djWlAyYjZFOUZ2ay0tMF9JSm1JZGFLTGpmb2NST2l4Nmw5UnY3MEZQN3NVd19OX1JJd3JWaTRRQnhLTVhoeDhhY0VJMkFya0Y2UXNpS0VZQUVfY0c4ajF4YXNrNGVySkplSGJ2YVNFMUZOeU9mbERveG03YXFINFR4X1pjcDdPQnFsSDFsNWxSa3M0QmhDTFFRRjhXYTlVSkJm?oc=5",
-    "quality": 9
-   }
-  ],
-  "source_quality": 9,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [
-   "un"
-  ],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 54.1
- },
- {
-  "id": "69258bc4571c",
-  "title": "Google DeepMind chief says AI models are now helping build better AI",
-  "summary": "Google DeepMind chief says AI models are now helping build better AI Business Standard",
-  "content": [
-   "Google DeepMind chief says AI models are now helping build better AI Business Standard"
-  ],
-  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
-  "keyFacts": [
-   "Google DeepMind chief says AI models are now helping build better AI Business Standard"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "reports",
-  "tags": [
-   "reports"
-  ],
-  "published_at": "2026-11-30T09:31:09.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 6,
-   "aiat": 5,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 9,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.1
- },
- {
-  "id": "ed2073d37bce",
-  "title": "UPSIFS Workshop 2026: Fireside chat explores how AI, cybersecurity and digital governance can drive MSME growth in Uttar Pradesh",
-  "summary": "The fireside chat, moderated by Mr. Atul Kumar, Director, Data Security Council of India (DSCI), featured Mr. Pranjal Yadav, IAS, Secretary, MSME Department, Government of Uttar Pradesh, and Ms. Akanksha Rana, IAS, Managing Director, Uttar Pradesh Development Systems Corporation Limited. The post UPSIFS Workshop 2026: Fireside chat explores how AI, cybersecurity and digital governance can drive MSME growth in Uttar Pradesh appeared first on SCC Times.",
-  "content": [
-   "The fireside chat, moderated by Mr. Atul Kumar, Director, Data Security Council of India (DSCI), featured Mr. Pranjal Yadav, IAS, Secretary, MSME Department, Government of Uttar Pradesh, and Ms. Akanksha Rana, IAS, Managing Director, Uttar Pradesh Development Systems Corporation Limited. The post UPSIFS Workshop 2026: Fireside chat explores how AI, cybersecurity and digital governance can drive MSME growth in Uttar Pradesh appeared first on SCC Times."
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Atul Kumar, Director, Data Security Council of India (DSCI), featured Mr.",
-   "Pranjal Yadav, IAS, Secretary, MSME Department, Government of Uttar Pradesh, and Ms.",
-   "Akanksha Rana, IAS, Managing Director, Uttar Pradesh Development Systems Corporation Limited.",
-   "The post UPSIFS Workshop 2026: Fireside chat explores how AI, cybersecurity and digital governance can drive MSME growth in Uttar Pradesh appeared first on SCC Times."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "legal"
-  ],
-  "published_at": "2026-11-30T09:30:04.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "SCC Online Blog",
-    "url": "https://www.scconline.com/blog/post/2026/11/30/upsifs-workshop-2026-fireside-chat-ai-cybersecurity-digital-governance-msme-growth/",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 8,
-  "national_importance": 7,
-  "mcq_value": 7,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 59.6
- },
- {
-  "id": "97b8e74650cc",
-  "title": "Prime Minister condoles loss of lives in a mishap in Satna, Madhya Pradesh",
-  "summary": "Prime Minister condoles loss of lives in a mishap in Satna, Madhya Pradesh www.pib.gov.in",
-  "content": [
-   "Prime Minister condoles loss of lives in a mishap in Satna, Madhya Pradesh www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "Prime Minister condoles loss of lives in a mishap in Satna, Madhya Pradesh www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T09:28:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91Qm1YSXNfV0djZFZQblR1VlFHQmFvaFk1RW52SnBKeUtvVWdtdUVjVU9ZQWMtOEFEWGRuS1k5VVRIQjRJRjBud3E1ek9hQlZCUmpXLU1PcmpxZVBQdlZsMUJ5ZXQ3bVp6Q0pB?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 9,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 52.6
- },
- {
-  "id": "586a5f20de85",
-  "title": "Pakistan’s Lahore Ranked As World’s Most Polluted City",
-  "summary": "Pakistan’s Lahore Ranked As World’s Most Polluted City Ommcom News",
-  "content": [
-   "Pakistan’s Lahore Ranked As World’s Most Polluted City Ommcom News"
-  ],
-  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
-  "keyFacts": [
-   "Pakistan’s Lahore Ranked As World’s Most Polluted City Ommcom News"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "reports",
-  "tags": [
-   "reports"
-  ],
-  "published_at": "2026-11-30T09:27:44.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Ommcom News",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbXktNHhMcmNFN1BwVHd1TXlPRWhWZW5wUVdGUGpja2lJSkxiQnExdzllVDgwOHBtMTFiY1RKYWtMcTVhcmhQSHMzTF82VHBBaDlIWjItQkRNMGFFY28ySnBPUk1wTnk4WVpJdXZ1U21IckpIQ3RlX2szSDBBSzk5OWRIQ0dCRGt4TTRDbGtOMGs?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 6,
-   "aiat": 5,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 9,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 43.6
- },
- {
-  "id": "6ab47a357cf6",
-  "title": "Supreme Court Asks Union, States To Consider Complete Ban On Retail Sale Of Acid By Private Persons;...",
-  "summary": "Supreme Court Asks Union, States To Consider Complete Ban On Retail Sale Of Acid By Private Persons;... Live Law",
-  "content": [
-   "Supreme Court Asks Union, States To Consider Complete Ban On Retail Sale Of Acid By Private Persons;... Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Supreme Court Asks Union, States To Consider Complete Ban On Retail Sale Of Acid By Private Persons;..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T09:27:43.000Z",
-  "created_at": "2026-12-01T15:59:16.340Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUnM0dVNoMUtEOXhZU2dhMnBnUXJibjlqUWJWZTRtc0VpajN3Q1VNS29WbUJNekZ2RW81a2I0SngzV21ZdHloQ0FmdXIxNjE4aFJPOHlBMFNnNmY0X19UajNqd0k1LTdtZWxzNkdCRk1CWVd3ai1ROXFQd05XLWV6OFNtNmE5Q1JUaEIyUmthR0lIYkV2MVRLeU05MVpacEJGYUo5bUZ4aXJYRmsyVHRndldCXzN5TTMzOVJpT3ZTTS1kczNBeHJlUlRYU3MtSnNISU9hVWNlX1pWRkVxQ0tnb1RNWnpkOGZTd0pUbzByQi1UaUV2dXUyUnhZX0tIdE9abmJn0gGIAkFVX3lxTFBqM0lEcmJDTlNvYXYzRlItaGZwWDZfYkM1dGprZy04UURGZms4Rk5jU05uQnBXMmotaWFwcFRiZHJqUEpHbktra0FhSWJpbWVSTGJuNE9ENngtT3JUSlZPcU92cjNRYW1laW01ZGE5Z28zOHN4d3pCeWZvbDdHSWY3SGh4T25WYWpuTzRtVm1KdXFfa0ctSFgwWndkMWpqOUJhOEU0OWZxTHZ0VVNjN0ZZREhTaWpIa3U4LVpnMEM3TG81N29lTmtXVEhIWkZEd2cyMm1aUkV0NWpFaUZrMzNNdmg2U0RIWHh3bTlEV0dLSUZkcUp4VWhEc3JQM3UzMDAyampRWEhyVA?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 6,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 66.1
- },
- {
-  "id": "2df2f2adf4ce",
-  "title": "Why some leaders from Bihar, UP have opposed the Centre’s new delimitation formula",
-  "summary": "Why some leaders from Bihar, UP have opposed the Centre’s new delimitation formula The Indian Express",
-  "content": [
-   "Why some leaders from Bihar, UP have opposed the Centre’s new delimitation formula The Indian Express"
-  ],
-  "whyMatters": "Institutions, constitutional bodies and legislative developments may be tested through names, articles and appointment rules.",
-  "keyFacts": [
-   "Why some leaders from Bihar, UP have opposed the Centre’s new delimitation formula The Indian Express"
-  ],
-  "examinerAngles": [
-   "Which constitutional article or body is involved?",
-   "Who appoints / removes the authority concerned?",
-   "Which house or committee is involved?"
-  ],
-  "category": "polity",
-  "tags": [
-   "polity"
-  ],
-  "published_at": "2026-11-30T09:23:40.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFRwZ3o2ZkprYWhrSjVROGFpUE1kUEhXbDBLX21zcFFxejZpbXM2bG5YT05mSUUwZUdWLWV6Z1g4bjBvSHo1amhHTlliTjhfZm1EQXlZUHZFWVVSV19DMmNLUGZicWxCMS14TzI5TGFjOHdrOFNQVEtiMjFhMzhSaVVXajJ0ODhxbFFMdy11V0dIazVRYlhUV2tkUUtDSGJLdkxoWDFSMG9TMS00cDdHYy1FS0tQRDUxSlRNQ3NYdGJkSzAwZlpEVGVEZ9IB0gFBVV95cUxQUTFVQjBLTzBhamNDOThiWWYzWXNPNnc1cDYyU1ZESW0weFRxYUg4WV95ZU1nMUtpV2QzdE9RbUxBN1lvS1M4cGVYSEs2ZVBFVkwxbkJQSVRGNlI2ZnAySmhRQ05VNURZM3FoVGpxZmNYeHJXeURjbjdJU0NRQURoT09PRzlXX3Y2aHNObjBQYkY0d0FlM1RVV2l5cVUzNHlMNWFMMWtBMzQxNzJkd1hfZF9QWDQ5bGdLSDUyV01BYVI2bzVvbFZaakU3NDk0WkVXYWc?oc=5",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 6,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 8,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.1
- },
- {
-  "id": "a3dd39900d81",
-  "title": "2026 LiveLaw (SC) 1228 | HOCKEY INDIA v. HOCKEY ASSOCIATION OF ODISHA & ORS.",
-  "summary": "2026 LiveLaw (SC) 1228 | HOCKEY INDIA v. HOCKEY ASSOCIATION OF ODISHA & ORS. Live Law",
-  "content": [
-   "2026 LiveLaw (SC) 1228 | HOCKEY INDIA v. HOCKEY ASSOCIATION OF ODISHA & ORS. Live Law"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "2026 LiveLaw (SC) 1228 | HOCKEY INDIA v."
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "sports",
-  "tags": [
-   "sports"
-  ],
-  "published_at": "2026-11-30T09:21:57.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmhRaEQwakl5UVpLZi1NbzFZYnY3UUZURDRocEVfWUZyUVRvUGVLNi15MU5XQUFNaEl1cGN5eldqcFV3STdDZjdxeWhhakdYWVBPVVVxSjNYRW42VFpZdFNpbDZRN2VZQ2plR21xN0VXSlVhUkwwZnBsZVhndkNjb1J3bzdyWXZldXpJdlU2YXE3Skp1ajRCenNhem5mQUVrQmJCbjdLZ0dOZGlBREFoVExsa0lhQdIBtgFBVV95cUxNRmhRaEQwakl5UVpLZi1NbzFZYnY3UUZURDRocEVfWUZyUVRvUGVLNi15MU5XQUFNaEl1cGN5eldqcFV3STdDZjdxeWhhakdYWVBPVVVxSjNYRW42VFpZdFNpbDZRN2VZQ2plR21xN0VXSlVhUkwwZnBsZVhndkNjb1J3bzdyWXZldXpJdlU2YXE3Skp1ajRCenNhem5mQUVrQmJCbjdLZ0dOZGlBREFoVExsa0lhQQ?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 4,
-  "exam": {
-   "nlsat": 4,
-   "aiat": 3,
-   "ssc": 5
-  },
-  "legal_relevance": 5,
-  "national_importance": 4,
-  "mcq_value": 10,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 43.1
- },
- {
-  "id": "3e14c0436666",
-  "title": "'Unfortunate That National Sport Dragged In Litigation' : Supreme Court Allows Hockey India Elections On...",
-  "summary": "'Unfortunate That National Sport Dragged In Litigation' : Supreme Court Allows Hockey India Elections On... Live Law",
-  "content": [
-   "'Unfortunate That National Sport Dragged In Litigation' : Supreme Court Allows Hockey India Elections On... Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "'Unfortunate That National Sport Dragged In Litigation' : Supreme Court Allows Hockey India Elections On..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T09:20:34.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb3ZrVVhmYXVtcldlcmxyeHhJSlFZX0dIWW5jQk9GcVVEMFQ4dDhlck12dlRXdjduTVFaU25jaVVWTjhJTjMxSEJua29rTE9oY1pya01QN0FoTURmRzNOQWZGakZLd09vM3JfLXdUZWNvOTR1YVcyUFJHcFdMNmVIX2tDUVI4WFBWck9CTmlUQmNCdlFhMkZ5WS12SnBZUnFG0gGmAUFVX3lxTE05Q0QycHQ0aXRyQi1SRFhER3JfRWpVamU5VW01VjNXbGxoMmVFWm9LTDdEUGI2eUxkb1ZFb1hYT3RnT3BCYXBIa19IZ2V6NzdQb3RhUEhfdmJBZDhEM3Z2RlZEQk5WdnB6UUZfQnBFR1ZkMXNBNVhLMGRvQW5VVDhlTWVMSnp6dkllZGR0MElwSXZEbm9mM3YwLWJkbmo3b3FZYlNBdEE?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 6,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 66.1
- },
- {
-  "id": "035bdb293cc7",
-  "title": "World AIDS Day at the United Nations in New York highlights access to testing, treatment and prevention as key to progress against HIV",
-  "summary": "World AIDS Day at the United Nations in New York highlights access to testing, treatment and prevention as key to progress against HIV UNAIDS",
-  "content": [
-   "World AIDS Day at the United Nations in New York highlights access to testing, treatment and prevention as key to progress against HIV UNAIDS"
-  ],
-  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
-  "keyFacts": [
-   "World AIDS Day at the United Nations in New York highlights access to testing, treatment and prevention as key to progress against HIV UNAIDS"
-  ],
-  "examinerAngles": [
-   "Where is the HQ of the organisation / which countries are involved?",
-   "What is India’s connection or stand?",
-   "When was the agreement / grouping formed?"
-  ],
-  "category": "international",
-  "tags": [
-   "UN"
-  ],
-  "published_at": "2026-11-30T09:15:36.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "UNAIDS",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWlxUG1pb3VRcGYxR0trLWVQb3k5NnZuVHJGTFNtaTZkc0JTVkRfNkd6c09Rd0p1VEJXcnVKYl90NmZXdkFSYUpWaWlsNXRzcmY1MS03MjA3VDZ6TGRlcm9iN2tobGU0RFdVbzJYSHFjaS01aWczbGFEOFJVaTAwZG5yNW5fZlhva2pvd0dLdkp3b2ZEZDlwcmlnWE9nN243Q0hHTEFhZWNzUklGNm5yYy1n?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 6,
-   "aiat": 5,
-   "ssc": 6
-  },
-  "legal_relevance": 2,
-  "national_importance": 6,
-  "mcq_value": 6,
-  "staticLinks": [
-   "un"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 43.6
- },
- {
-  "id": "afe44890961d",
-  "title": "Asia Power Index 2026: Key Findings Report – A Review",
-  "summary": "Asia Power Index 2026: Key Findings Report – A Review India's World",
-  "content": [
-   "Asia Power Index 2026: Key Findings Report – A Review India's World"
-  ],
-  "whyMatters": "Index/report questions ask India’s rank, the top-ranked country and the publishing organisation.",
-  "keyFacts": [
-   "Asia Power Index 2026: Key Findings Report – A Review India's World"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "reports",
-  "tags": [
-   "reports"
-  ],
-  "published_at": "2026-11-30T09:14:11.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "India's World",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SYVdwaUtYakpNSzR5MkM5VjBuVWs3ZUdPMmZXanVCdXBoWUtYdzdiZENaRmZiczB6b3cwRGU0Q2duOHN4WFNkTThQUGc0TVdfS0FKaVFZOXBCajdUZHdlYXM1aEpzUllVZTVIRnZFZ21uYkZWQ2lKQkxzWDFOVm8?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 8,
-   "aiat": 7,
-   "ssc": 9
-  },
-  "legal_relevance": 2,
-  "national_importance": 4,
-  "mcq_value": 10,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 50.6
- },
- {
-  "id": "6d89641a93ec",
-  "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-  "summary": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike Bloomberg.com",
-  "content": [
-   "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike Bloomberg.com"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike Bloomberg.com"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "RBI"
-  ],
-  "published_at": "2026-11-30T09:13:22.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWERucnZ2V3Fvb0pKR2NHbVQ2U3Yzc3lIRnR6QlZVTjE4YW5FckU1SzVIYjdKazZtbjVCVl9CaFFDY0g4bmlSZUlzUlVMMENpNFhuRFh2QllPZVdPbE1KaUpJbWFQc3JzY2VXcmtKM3BvLUhTNktHWDZmM2pUcWZmYUw4Z1QwNTNLTV9mTVhJVnZhRWN1UkVEN3pOUlplc3QzMjlsY3RlQ2NIcmc0MGdJUGJMa3U?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [
-   "rbi"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.1
- },
- {
-  "id": "65a06b952fab",
-  "title": "India’s Energy Transformation to Be Driven by Clean Energy, Nuclear Power and Waste-to-Wealth; Dr. Jitendra Singh Emphasises Reliable Power for AI and Data Centre Revolution",
-  "summary": "India’s Energy Transformation to Be Driven by Clean Energy, Nuclear Power and Waste-to-Wealth; Dr. Jitendra Singh Emphasises Reliable Power for AI and Data Centre Revolution www.pib.gov.in",
-  "content": [
-   "India’s Energy Transformation to Be Driven by Clean Energy, Nuclear Power and Waste-to-Wealth; Dr. Jitendra Singh Emphasises Reliable Power for AI and Data Centre Revolution www.pib.gov.in"
-  ],
-  "whyMatters": "This item may be tested through the names, places, numbers and institutions it mentions. Verify details at the original source.",
-  "keyFacts": [
-   "India’s Energy Transformation to Be Driven by Clean Energy, Nuclear Power and Waste-to-Wealth; Dr.",
-   "Jitendra Singh Emphasises Reliable Power for AI and Data Centre Revolution www.pib.gov.in"
-  ],
-  "examinerAngles": [
-   "Which person / place / institution / number can be asked?",
-   "What is the static-GK link?"
-  ],
-  "category": "national",
-  "tags": [
-   "national"
-  ],
-  "published_at": "2026-11-30T09:11:00.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUFpsUmdoZlJYZXJXdXhmZldiRVEzWXM0cnQ2cjhwQjRiUkh6VEFLV0ZYRHUzcF9aYWlsS3hOYnJMazdGbk0zb2c1VWIzdDY5cmFmYXNiY1dxaG81TVlEYWZNclBaNHJKdWg4?oc=5",
-    "quality": 10
-   }
-  ],
-  "source_quality": 10,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 49.6
- },
- {
-  "id": "b78b83572e76",
-  "title": "Daily Quiz | On Mark Twain",
-  "summary": "A quiz on Mark Twain on the occasion of celebrated American humourist’s birthday",
-  "content": [
-   "A quiz on Mark Twain on the occasion of celebrated American humourist’s birthday"
-  ],
-  "whyMatters": "Questions typically ask which countries/organisations are involved, headquarters, founding years and India’s connection.",
-  "keyFacts": [
-   "A quiz on Mark Twain on the occasion of celebrated American humourist’s birthday"
-  ],
-  "examinerAngles": [
-   "Where is the HQ of the organisation / which countries are involved?",
-   "What is India’s connection or stand?",
-   "When was the agreement / grouping formed?"
-  ],
-  "category": "international",
-  "tags": [
-   "international"
-  ],
-  "published_at": "2026-11-30T09:03:18.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "The Hindu",
-    "url": "https://www.thehindu.com/news/international/daily-quiz-on-mark-twain/article71760024.ece",
-    "quality": 8
-   }
-  ],
-  "source_quality": 8,
-  "relevance_score": 5,
-  "exam": {
-   "nlsat": 5,
-   "aiat": 4,
-   "ssc": 5
-  },
-  "legal_relevance": 2,
-  "national_importance": 6,
-  "mcq_value": 6,
-  "staticLinks": [],
-  "legalLinks": [],
-  "verified": true,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 45.1
- },
- {
-  "id": "4d050b83ddce",
-  "title": "'Glaring Affront To Article 21': Karnataka High Court Awards ₹1 Lakh Compensation To Nurse Illegally...",
-  "summary": "'Glaring Affront To Article 21': Karnataka High Court Awards ₹1 Lakh Compensation To Nurse Illegally... Live Law",
-  "content": [
-   "'Glaring Affront To Article 21': Karnataka High Court Awards ₹1 Lakh Compensation To Nurse Illegally... Live Law"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "'Glaring Affront To Article 21': Karnataka High Court Awards ₹1 Lakh Compensation To Nurse Illegally..."
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "High Court",
-   "Constitution"
-  ],
-  "published_at": "2026-11-30T09:00:38.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Live Law",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLV9OVTVkVElvOUtKV1E1cm1TYlk4Yk5MdF8tcWNKQTVnT2t4OFBRNnZNeGYyZVhJbldvRElpeUlmRndySk9GOXRMSDJOYlFWVXZGMnNOVEx3TUlMNENCVkVQYzU1TG9HRzZkX2VfTU5MV05RellYcEpFbG0zZloyckp3WkNlSXpHRTVkcUo1VTVKTlFlRjV4OVlXc1ZxVEZvVTJiUFAwdFFPeTdqUnktWkE2dGFyOV8yR2wydnBSclFaMVVraFd0d0l3LWlnZERsTlhsQ0ZfbHAxd9IB3wFBVV95cUxOUnlPNUZJMEZjak52b3JtWVV5MDVIR2o3VGgxM29zYWhlLUc4eXdvMENoQXYxdGhqY043bEFfTXZSRm9aOEpwNjZ0QnR6V1JCNm5mMDF1MFNsd25QV0YzaHNNSWVxeDZLU2x5VmFKTlFjRFpraXhxQXdCaHBpY2N5WDBEdE4wTjE3ckFSRVNydGJhT2h5cGsyY2JOc045OGg1MVA3WnBBNWFiQnkyR2Z2TFpVa2pYaktSSUc3WkxhYVBQTVBpdDhnSUdERTEtdU8zUEt5MmYtQmEwOVNaamNN?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 6,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 7,
-   "ssc": 6
-  },
-  "legal_relevance": 10,
-  "national_importance": 7,
-  "mcq_value": 8,
-  "staticLinks": [],
-  "legalLinks": [
-   "article-21"
-  ],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 59.1
- },
- {
-  "id": "a2b572c57a27",
-  "title": "India’s Forex Reserves: RBI’s Gold Repatriation",
-  "summary": "India’s Forex Reserves: RBI’s Gold Repatriation Drishti IAS",
-  "content": [
-   "India’s Forex Reserves: RBI’s Gold Repatriation Drishti IAS"
-  ],
-  "whyMatters": "Policy rates, regulators and economic indicators can be tested as facts (who announced, what figure) and as definitions.",
-  "keyFacts": [
-   "India’s Forex Reserves: RBI’s Gold Repatriation Drishti IAS"
-  ],
-  "examinerAngles": [
-   "Which institution announced it and under which Act?",
-   "What is the exact rate / figure announced?",
-   "Define the term (repo rate, CPI, GDP, fiscal deficit)."
-  ],
-  "category": "economy",
-  "tags": [
-   "RBI"
-  ],
-  "published_at": "2026-11-30T08:57:38.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "Drishti IAS",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTgtM1JHWkJGU1hIOWk1bEIyNzNETUJnMm1fdklSd2R3TzVjRUJPLXdqT1YxYWFPM3dVZXk0VmxYT1JUbjJBeDIxWUdBcEFDeFFmc2N5c1Fvc1RiQjBmcE9qNktPM21DdFlSS2tFYV9mNUdXN2QyOTBVZWwxdVc3b2pIOW42NW1hNXJ3Y3NxRnVVR0dhSDlPQWZNS3ZxR243UVpHMzMtVQ?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 7,
-  "exam": {
-   "nlsat": 7,
-   "aiat": 6,
-   "ssc": 7
-  },
-  "legal_relevance": 2,
-  "national_importance": 7,
-  "mcq_value": 6,
-  "staticLinks": [
-   "rbi"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 48.1
- },
- {
-  "id": "bf6ac50bc2f4",
-  "title": "Hockey India Elections On December 5 Cleared By Supreme Court, Orissa HC Stay Set Aside",
-  "summary": "Hockey India Elections On December 5 Cleared By Supreme Court, Orissa HC Stay Set Aside LawChakra",
-  "content": [
-   "Hockey India Elections On December 5 Cleared By Supreme Court, Orissa HC Stay Set Aside LawChakra"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Hockey India Elections On December 5 Cleared By Supreme Court, Orissa HC Stay Set Aside LawChakra"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T08:54:31.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "LawChakra",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5haEd1bkh1Q0hvRWZQdjlBZHdObXpSQm5qOGZGc0cweTFISzZpS0RLVkt5R09kSkpNdDI2OFBRd01wZ2JXX1ZmZXRpUVhBM0xyZmdiY0l4ZTMzRHZkYU9pS1ZoVGtJWXhDdWc?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 7,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 67.1
- },
- {
-  "id": "fb31f7cc656e",
-  "title": "Supreme Court Orders Fresh Land Acquisition For AP Sub-Station, Rejects Rs 154 Crore Cost Plea",
-  "summary": "Supreme Court Orders Fresh Land Acquisition For AP Sub-Station, Rejects Rs 154 Crore Cost Plea LawChakra",
-  "content": [
-   "Supreme Court Orders Fresh Land Acquisition For AP Sub-Station, Rejects Rs 154 Crore Cost Plea LawChakra"
-  ],
-  "whyMatters": "Judgments, statutes and constitutional provisions are the most testable current-affairs area for law entrance exams. Note the court/bench, the provision involved and the principle laid down.",
-  "keyFacts": [
-   "Supreme Court Orders Fresh Land Acquisition For AP Sub-Station, Rejects Rs 154 Crore Cost Plea LawChakra"
-  ],
-  "examinerAngles": [
-   "Which Article / Act / provision is involved?",
-   "Bench strength and which judge authored the judgment?",
-   "Which earlier case was relied on, distinguished or overruled?",
-   "Which legal doctrine (basic structure, proportionality, etc.) applies?"
-  ],
-  "category": "legal",
-  "tags": [
-   "Supreme Court"
-  ],
-  "published_at": "2026-11-30T08:51:01.000Z",
-  "created_at": "2026-11-30T22:28:38.716Z",
-  "sources": [
-   {
-    "name": "LawChakra",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSHcxX095OGhpRWh6TTM4VGxya29fclpfLWFfRVFWbmM1ZVVWQUVUMzIzY2MycVJJMi1QVUFCdEdPSUQxX0Z3R09ndFJPbXROOWNuMHlsR2tzekEtSUZkWkphUGtWT19MdkE?oc=5",
-    "quality": 5
-   }
-  ],
-  "source_quality": 5,
-  "relevance_score": 8,
-  "exam": {
-   "nlsat": 9,
-   "aiat": 9,
-   "ssc": 8
-  },
-  "legal_relevance": 10,
-  "national_importance": 9,
-  "mcq_value": 7,
-  "staticLinks": [
-   "supreme-court"
-  ],
-  "legalLinks": [],
-  "verified": false,
-  "ai_generated": false,
-  "is_demo": false,
-  "priority_score": 67.1
  }
 ]
