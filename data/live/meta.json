@@ -1,9 +1,10 @@
 {
- "last_fetch_at": "2026-12-20T17:16:55.312Z",
+ "last_fetch_at": "2026-12-20T21:31:05.256Z",
  "failed_sources": [
-  "LiveLaw"
+  "LiveLaw",
+  "Google News"
  ],
- "fetched": 698,
- "added": 111,
- "merged": 7
+ "fetched": 653,
+ "added": 43,
+ "merged": 1
 }
