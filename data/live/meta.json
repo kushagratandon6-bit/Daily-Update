@@ -1,11 +1,10 @@
 {
- "last_fetch_at": "2026-12-26T09:50:44.114Z",
+ "last_fetch_at": "2026-12-26T17:39:05.341Z",
  "failed_sources": [
-  "SEBI",
-  "The Indian Express",
+  "PIB",
   "LiveLaw"
  ],
- "fetched": 605,
- "added": 166,
- "merged": 5
+ "fetched": 691,
+ "added": 160,
+ "merged": 15
 }
